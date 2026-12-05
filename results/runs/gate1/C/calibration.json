@@ -1,0 +1,35 @@
+{
+  "noise_sd_mean": 4.360390663146973,
+  "noise_sd_median": 3.6227705478668213,
+  "noise_sd_top8_dims": [
+    458,
+    2570,
+    2718,
+    2730,
+    835,
+    3206,
+    2107,
+    1803
+  ],
+  "noise_sd_top8": [
+    382.54,
+    331.5,
+    91.43,
+    82.02,
+    34.07,
+    33.21,
+    31.81,
+    30.8
+  ],
+  "frac_noise_var_in_top8": 0.7758303284645081,
+  "clean_slot_sd_mean": 4.27162504196167,
+  "procrustes_resid_sd_mean_fit": 0.5574015974998474,
+  "procrustes_resid_sd_mean_val": 0.5596766471862793,
+  "unrotated_trialmean_resid_sd_mean_val": 0.42766135931015015,
+  "clean_trialmean_sd_mean": 0.1790216863155365,
+  "procrustes_r_dim": 256,
+  "clean_val_trialmean_var_outside_subspace_frac": 0.006531119346618652,
+  "procrustes_frac_var_in_top8": 0.2635483145713806,
+  "n_fit": 900,
+  "n_val": 100
+}

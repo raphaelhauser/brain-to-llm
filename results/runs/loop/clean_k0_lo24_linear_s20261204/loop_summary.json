@@ -1,0 +1,22 @@
+{
+  "args": {
+    "checkpoint": "$WEIGHTS_DIR/is5_ckpt_Qwen25_7B_T12.pt",
+    "data_dir": "$DATA_DIR",
+    "upstream": "$UPSTREAM",
+    "out_dir": "$RUNS_DIR/loop/clean_k0_lo24_linear_s20261204",
+    "source": "clean",
+    "l_out": 24,
+    "bridge": "linear",
+    "k": 0,
+    "epochs": 20,
+    "lr": 0.0003,
+    "bs": 16,
+    "seed": 20261204
+  },
+  "best_val_ce": 0.06316963978211529,
+  "minutes": 2.28,
+  "files": [
+    "prefs_test.pt",
+    "prefs_test_noise.pt"
+  ]
+}

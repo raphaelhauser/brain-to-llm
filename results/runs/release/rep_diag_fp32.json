@@ -1,0 +1,19 @@
+{
+  "checkpoint": "$WEIGHTS_DIR/is5_ckpt_Qwen25_7B_T12.pt",
+  "inject_layer": 18,
+  "n_trials": 100,
+  "n_sentences": 98,
+  "cka_pooled": 0.3563,
+  "cka_null_mean": 0.1174,
+  "cka_null_q95": 0.1388,
+  "cka_perm_p": 0.001,
+  "cos_centered_match": 0.0425,
+  "cos_centered_mismatch_shift7": 0.0051,
+  "retrieval_top1": 0.04,
+  "retrieval_top5": 0.16,
+  "retrieval_chance_top1": 0.0102,
+  "brain_vec_norm_mean": 161.02,
+  "native_token_norm_mean": 80.69,
+  "l_mu_norm": 322.32,
+  "l_sd_mean": 2.9034
+}

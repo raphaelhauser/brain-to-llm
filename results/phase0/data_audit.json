@@ -1,0 +1,58 @@
+{
+  "train_files": {
+    "sentenceData/t12.2023.11.28_attempted_50words.mat": {
+      "n_trials": 200,
+      "n_unique_sentences": 200
+    },
+    "sentenceData/t12.2023.11.28_imagined_50words.mat": {
+      "n_trials": 200,
+      "n_unique_sentences": 200
+    },
+    "chittychittybangbang/t12.2024.12.06_chittychittybangbang_50words.mat": {
+      "n_trials": 280,
+      "n_unique_sentences": 271
+    },
+    "chittychittybangbang/t12.2024.12.17_chittychittybangbang_50words.mat": {
+      "n_trials": 160,
+      "n_unique_sentences": 157
+    },
+    "chittychittybangbang/t12.2024.12.19_chittychittybangbang_50words.mat": {
+      "n_trials": 160,
+      "n_unique_sentences": 158
+    }
+  },
+  "n_train_trials": 1000,
+  "n_test_trials": 100,
+  "n_test_unique_sentences": 98,
+  "test_sentence_max_repeats": 2,
+  "test_trials_whose_sentence_is_in_training": 19,
+  "test_unique_sentences_in_training": 17,
+  "test_sentences_in_training_list": [
+    "Are you tired?",
+    "Hope you are comfortable.",
+    "I am not hungry.",
+    "I am not okay.",
+    "I feel hope.",
+    "I feel very comfortable.",
+    "I hope they have faith.",
+    "I hope you are right.",
+    "I like my nurse.",
+    "I need my glasses.",
+    "It is good.",
+    "Need it?",
+    "Tell my family I do not feel comfortable.",
+    "They are coming here.",
+    "They are coming outside.",
+    "What do you do?",
+    "Yes, I feel very thirsty."
+  ],
+  "foil_offsets": [
+    50,
+    33,
+    66
+  ],
+  "trials_where_a_foil_sentence_equals_true_sentence": 1,
+  "swap7_same_sentence": 0,
+  "swap50_same_sentence": 0,
+  "test_has_keyword_trials": 0
+}

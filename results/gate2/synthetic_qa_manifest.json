@@ -1,0 +1,5150 @@
+{
+ "seed": 20261205,
+ "model": "Qwen/Qwen2.5-7B-Instruct",
+ "system_prompt": "Describe the speaker's communicative intent or topic in 2 to 6 abstract English words, without repeating the words of the sentence.",
+ "user_prompt": "Sentence: \"{s}\"\nWrite three different abstract descriptions of its intent, 2 to 6 words each, one per line, no numbering.",
+ "upstream_gist_prompt": "Summarize the speaker's communicative intent or topic in 4 to 8 abstract English words without repeating the exact words of the sentence.",
+ "n_train_trials": 1000,
+ "unique_train_sentences": 706,
+ "excluded_test_shared_sentences": [
+  "Are you tired?",
+  "Hello, how are you?",
+  "Hope you are comfortable.",
+  "I am not hungry.",
+  "I am not okay.",
+  "I feel hope.",
+  "I feel very comfortable.",
+  "I hope they have faith.",
+  "I hope you are right.",
+  "I like my nurse.",
+  "I need my glasses.",
+  "It is good.",
+  "Need it?",
+  "Tell my family I do not feel comfortable.",
+  "They are coming here.",
+  "They are coming outside.",
+  "What do you do?",
+  "Yes, I feel very thirsty."
+ ],
+ "qa_train_sentences": [
+  "Am I closer?",
+  "Am I coming up?",
+  "Am I going?",
+  "Are my glasses bad?",
+  "Are my glasses very good?",
+  "Are they coming?",
+  "Are they hungry?",
+  "Are they right?",
+  "Are you going?",
+  "Are you good?",
+  "Are you it?",
+  "Are you outside?",
+  "Bring here.",
+  "Bring it up.",
+  "Bring my computer here, please.",
+  "Bring my family here.",
+  "Bring my glasses.",
+  "Clean here.",
+  "Clean that up.",
+  "Clean up that.",
+  "Clean you up.",
+  "Closer here.",
+  "Coming outside is good.",
+  "Coming outside is very good.",
+  "Coming up is very good.",
+  "Coming up.",
+  "Computer is no good.",
+  "Do I have my music?",
+  "Do good.",
+  "Do i?",
+  "Do it good.",
+  "Do it.",
+  "Do no good.",
+  "Do right.",
+  "Do they have it?",
+  "Do they have my glasses?",
+  "Do they help?",
+  "Do they need help?",
+  "Do they not?",
+  "Do what please.",
+  "Do you feel good?",
+  "Do you have hope?",
+  "Do you have it coming?",
+  "Do you have it here?",
+  "Do you have my music?",
+  "Do you have success?",
+  "Do you like glasses?",
+  "Do you like help?",
+  "Do you like that?",
+  "Do you need it?",
+  "Do you please?",
+  "Do you what?",
+  "Do you?",
+  "Faith is right here.",
+  "Family is not okay.",
+  "Feel it coming?",
+  "Feel it?",
+  "Feel like success?",
+  "Going good.",
+  "Good faith.",
+  "Goodbye what?",
+  "Goodbye you.",
+  "Have faith.",
+  "Have it.",
+  "Have not.",
+  "Hello you.",
+  "Hello, do I need help?",
+  "Hello, is help coming?",
+  "Hello, please clean that up.",
+  "Help clean up.",
+  "Help it.",
+  "Help please.",
+  "Help what?",
+  "Here is my family.",
+  "Here is that.",
+  "Here is what?",
+  "Hope is coming.",
+  "Hope is not.",
+  "Hope is that good.",
+  "Hope it is.",
+  "Hope they are.",
+  "Hope they do good.",
+  "Hope they feel comfortable.",
+  "Hope they feel good.",
+  "Hope they feel not comfortable.",
+  "Hope they feel not hungry.",
+  "Hope they feel okay.",
+  "Hope they feel right.",
+  "Hope they help you.",
+  "Hope they help.",
+  "Hope you are good.",
+  "Hope you are here.",
+  "Hope you are not tired.",
+  "Hope you are okay.",
+  "Hope you do.",
+  "Hope you feel not thirsty.",
+  "Hope you feel.",
+  "Hope you have success.",
+  "Hope you have.",
+  "Hope you like music.",
+  "Hope you like that.",
+  "How am I going outside?",
+  "How are they going outside?",
+  "How are you here?",
+  "How are you?",
+  "How bad is it going?",
+  "How clean am I?",
+  "How clean are my glasses?",
+  "How clean are they?",
+  "How clean are you?",
+  "How do I feel?",
+  "How do they help?",
+  "How do you do it right here?",
+  "How do you do that please?",
+  "How do you do what?",
+  "How do you have that?",
+  "How do you tell that?",
+  "How good are you?",
+  "How hungry am I?",
+  "How hungry is my family?",
+  "How hungry is my nurse?",
+  "How is it bad?",
+  "How is it going?",
+  "How is it right?",
+  "How is it?",
+  "How is my music?",
+  "How is my nurse coming up?",
+  "How is that bad?",
+  "How is that right?",
+  "How is that?",
+  "How they do.",
+  "How thirsty is my family?",
+  "How tired are you?",
+  "How tired is my family?",
+  "How tired is my nurse?",
+  "How where?",
+  "I am going here.",
+  "I am hungry.",
+  "I am like that clean.",
+  "I am no good.",
+  "I am not good.",
+  "I am not it.",
+  "I am not right.",
+  "I am not very thirsty.",
+  "I am that bad.",
+  "I am that you.",
+  "I am very good.",
+  "I clean it up.",
+  "I clean it.",
+  "I clean my glasses.",
+  "I clean up.",
+  "I do feel it.",
+  "I do help.",
+  "I do it like that.",
+  "I do need help.",
+  "I do need you.",
+  "I do not do that.",
+  "I do not feel hungry.",
+  "I do not have glasses.",
+  "I do not have my glasses.",
+  "I do not hope it is goodbye.",
+  "I do not like my glasses here.",
+  "I do not need help.",
+  "I do not need it.",
+  "I feel bad here.",
+  "I feel good here.",
+  "I feel it.",
+  "I feel like it is.",
+  "I feel like that.",
+  "I feel okay.",
+  "I feel right.",
+  "I feel very good.",
+  "I feel very tired.",
+  "I feel you.",
+  "I have faith.",
+  "I have glasses like that.",
+  "I have glasses.",
+  "I have hope.",
+  "I have it.",
+  "I have no faith.",
+  "I have no help.",
+  "I have no hope.",
+  "I have no success.",
+  "I have that right.",
+  "I have that.",
+  "I have you clean.",
+  "I have you here.",
+  "I help tired nurse.",
+  "I hope I am not here.",
+  "I hope I am thirsty.",
+  "I hope I do not need my computer.",
+  "I hope I feel good.",
+  "I hope I have good family.",
+  "I hope I have good nurse.",
+  "I hope I have nurse.",
+  "I hope I have very good nurse.",
+  "I hope it is going.",
+  "I hope it is here.",
+  "I hope it is success.",
+  "I hope it is.",
+  "I hope my family is thirsty.",
+  "I hope they are closer.",
+  "I hope they are going.",
+  "I hope they are right.",
+  "I hope they do it.",
+  "I hope they do not need my family.",
+  "I hope they feel good.",
+  "I hope they need it.",
+  "I hope they need my computer.",
+  "I hope they need my faith.",
+  "I hope they need my music.",
+  "I hope you are closer.",
+  "I hope you are going.",
+  "I hope you are not here.",
+  "I hope you do not need glasses.",
+  "I hope you do not need my computer.",
+  "I hope you do not need my faith.",
+  "I hope you do not need my family.",
+  "I hope you do okay.",
+  "I hope you have faith.",
+  "I hope you have hope.",
+  "I hope you have it.",
+  "I hope you have my faith.",
+  "I hope you have my family.",
+  "I hope you have nurse.",
+  "I hope you have.",
+  "I hope you like it okay?",
+  "I hope you like my music.",
+  "I hope you like that.",
+  "I like how comfortable my family is.",
+  "I like how comfortable my nurse is.",
+  "I like how comfortable you are.",
+  "I like how they tell it.",
+  "I like music.",
+  "I like my computer.",
+  "I like my glasses like that.",
+  "I like my music like that.",
+  "I like my music.",
+  "I like that.",
+  "I need faith, bring it.",
+  "I need glasses.",
+  "I need help.",
+  "I need music.",
+  "I need my computer right here.",
+  "I need my glasses right here.",
+  "I need my hope.",
+  "I need my music right here.",
+  "I need my nurse.",
+  "I need very good faith.",
+  "I tell you I am hungry.",
+  "I tell you I am thirsty.",
+  "I tell you I feel comfortable.",
+  "I tell you I feel hungry.",
+  "I tell you my family is comfortable.",
+  "I tell you my family is not comfortable.",
+  "I tell you my family is not hungry.",
+  "I tell you my family is not thirsty.",
+  "I tell you my nurse is not comfortable.",
+  "I tell you my nurse is thirsty.",
+  "Is it comfortable?",
+  "Is it coming outside?",
+  "Is it going?",
+  "Is it not?",
+  "Is it that bad?",
+  "Is it that good?",
+  "Is it that?",
+  "Is it you?",
+  "Is my family coming closer?",
+  "Is my family going outside?",
+  "Is my family good?",
+  "Is my family okay?",
+  "Is my family very comfortable?",
+  "Is my nurse closer?",
+  "Is my nurse thirsty?",
+  "It is bad.",
+  "It is coming here.",
+  "It is coming right up.",
+  "It is going outside.",
+  "It is not goodbye.",
+  "It is not it.",
+  "It is that bad.",
+  "It is that good.",
+  "It is what they have.",
+  "It is what you have.",
+  "Like it please.",
+  "Music is good.",
+  "Music is here.",
+  "Music please.",
+  "My computer is not clean.",
+  "My computer is not good.",
+  "My faith is good.",
+  "My faith is right here.",
+  "My faith is very good.",
+  "My family is clean.",
+  "My family is coming here.",
+  "My family is coming outside.",
+  "My family is hungry.",
+  "My family is my faith.",
+  "My family is not going outside.",
+  "My family is not hungry.",
+  "My family is not okay.",
+  "My family is not tired.",
+  "My family is not very hungry.",
+  "My family is right outside.",
+  "My family is very hungry.",
+  "My glasses are not clean.",
+  "My glasses are right here.",
+  "My hope is good.",
+  "My music is here.",
+  "My music is my hope.",
+  "My music is not okay.",
+  "My music is okay.",
+  "My nurse is coming here.",
+  "My nurse is coming outside.",
+  "My nurse is going outside.",
+  "My nurse is going.",
+  "My nurse is like that.",
+  "My nurse is not good.",
+  "My nurse is not like that.",
+  "My nurse is not outside.",
+  "My nurse is not right.",
+  "My nurse is not very tired.",
+  "My nurse is thirsty.",
+  "My nurse is very good.",
+  "My success is closer.",
+  "No help please.",
+  "No music here.",
+  "No, I am not hungry.",
+  "No, I do not feel comfortable.",
+  "No, it is not goodbye.",
+  "No, my family is not going outside.",
+  "No, my nurse is not coming here.",
+  "No, they are not going up.",
+  "No, they are not going.",
+  "Not bad, right?",
+  "Not good.",
+  "Not like that.",
+  "Not music.",
+  "Not right.",
+  "Not tired.",
+  "Not very bad.",
+  "Nurse is here.",
+  "Nurse is not okay.",
+  "Okay, how is it?",
+  "Okay, please.",
+  "Okay, yes.",
+  "Outside help.",
+  "Please bring.",
+  "Please clean my glasses.",
+  "Please do it right.",
+  "Please do not feel bad.",
+  "Please do.",
+  "Please have faith.",
+  "Please no, not like that.",
+  "Please tell my family I am comfortable.",
+  "Please tell my family I need it.",
+  "Please tell my family I need my computer.",
+  "Please tell my nurse I am going up.",
+  "Please tell my nurse I am okay.",
+  "Please tell my nurse I am tired.",
+  "Please tell my nurse goodbye.",
+  "Please tell my nurse.",
+  "Please, I need it.",
+  "Please, do not bring.",
+  "Please, is it closer?",
+  "Right outside.",
+  "Tell my family I am comfortable.",
+  "Tell my family I am not comfortable.",
+  "Tell my family I do not feel thirsty.",
+  "Tell my family I feel comfortable.",
+  "Tell my family they are not comfortable.",
+  "Tell my family they are thirsty.",
+  "Tell my family they do not feel hungry.",
+  "Tell my family you do not feel thirsty.",
+  "Tell my nurse I am not hungry.",
+  "Tell my nurse I do not feel comfortable.",
+  "Tell my nurse I do not feel hungry.",
+  "Tell my nurse I do not feel thirsty.",
+  "Tell my nurse goodbye.",
+  "Tell my nurse you are comfortable.",
+  "Tell my nurse you are not comfortable.",
+  "Tell my nurse you feel thirsty.",
+  "That is closer.",
+  "That is good.",
+  "That is like music.",
+  "That is like success.",
+  "That is not bad.",
+  "That is not comfortable.",
+  "That is not it.",
+  "That is not okay.",
+  "That is okay.",
+  "That is very comfortable.",
+  "That it is not.",
+  "That you need.",
+  "That you.",
+  "They are bad.",
+  "They are not clean.",
+  "They are not going outside.",
+  "They are not good.",
+  "They are not like that.",
+  "They are not thirsty.",
+  "They are very bad.",
+  "They are you.",
+  "They do have it.",
+  "They do here.",
+  "They do it like that.",
+  "They do it.",
+  "They do not have family.",
+  "They do not have my computer.",
+  "They do not have nurse.",
+  "They do not have success.",
+  "They do not like my family.",
+  "They do not like my music.",
+  "They do not need computer.",
+  "They do not need help.",
+  "They do not need it.",
+  "They do not need music.",
+  "They do.",
+  "They feel tired.",
+  "They feel very comfortable.",
+  "They have help.",
+  "They have it right.",
+  "They have no need.",
+  "They have no success.",
+  "They have that.",
+  "They help you.",
+  "They help.",
+  "They hope I have my glasses.",
+  "They hope I have my nurse.",
+  "They hope it is bad.",
+  "They hope it is music.",
+  "They hope my family is here.",
+  "They hope my family is okay.",
+  "They hope my family is right here.",
+  "They hope my nurse is good.",
+  "They hope they bring here.",
+  "They hope you are closer.",
+  "They hope you are good.",
+  "They hope you have my faith.",
+  "They like how I tell it.",
+  "They like how you tell it.",
+  "They like it clean.",
+  "They like my computer like that.",
+  "They like my glasses.",
+  "They like my nurse.",
+  "They need help.",
+  "They need it closer.",
+  "They need it coming up.",
+  "They need it going.",
+  "They need it outside.",
+  "They need it.",
+  "They need my family right here.",
+  "They need my music right here.",
+  "They need my music.",
+  "They need my nurse right here.",
+  "They need my nurse.",
+  "They need not.",
+  "They need success.",
+  "They need that.",
+  "They tell you I am comfortable.",
+  "They tell you I feel comfortable.",
+  "They tell you my family is hungry.",
+  "They tell you my family is not comfortable.",
+  "They tell you my family is not thirsty.",
+  "They tell you my nurse is not hungry.",
+  "They what?",
+  "Very comfortable.",
+  "Very good here.",
+  "Very hungry.",
+  "Very not good.",
+  "What are they not?",
+  "What do I have?",
+  "What do I tell my nurse?",
+  "What do they bring?",
+  "What do they do right?",
+  "What do they do?",
+  "What do they feel?",
+  "What do they have?",
+  "What do they tell my family?",
+  "What do you feel like?",
+  "What do you help?",
+  "What do you like?",
+  "What do you tell my family?",
+  "What do you tell my nurse?",
+  "What good is that?",
+  "What is comfortable?",
+  "What is hungry?",
+  "What is it like?",
+  "What is it not?",
+  "What is it, please?",
+  "What is it?",
+  "What is music?",
+  "What is not right?",
+  "What is okay?",
+  "What is that like?",
+  "What is very bad?",
+  "What is where?",
+  "What, where?",
+  "Where are they going here?",
+  "Where are you, up?",
+  "Where is help?",
+  "Where is hope?",
+  "Where is my family going?",
+  "Where is my hope?",
+  "Where is that help?",
+  "Where is up?",
+  "Where they are not.",
+  "Where you need help.",
+  "Where you need it.",
+  "Yes, I am coming here.",
+  "Yes, I am going here.",
+  "Yes, I am tired.",
+  "Yes, I am very hungry.",
+  "Yes, I am very thirsty.",
+  "Yes, I am very tired.",
+  "Yes, I am.",
+  "Yes, I do.",
+  "Yes, I feel good.",
+  "Yes, I feel tired.",
+  "Yes, I feel very good.",
+  "Yes, I feel very hungry.",
+  "Yes, I feel very tired.",
+  "Yes, do it.",
+  "Yes, it is bad.",
+  "Yes, it is coming.",
+  "Yes, it is goodbye.",
+  "Yes, it is that.",
+  "Yes, like that.",
+  "Yes, my family is going here.",
+  "Yes, my nurse is coming here.",
+  "Yes, they are coming.",
+  "Yes, they do.",
+  "Yes, they have.",
+  "Yes, you are coming here.",
+  "Yes, you have it right.",
+  "Yes, you need it.",
+  "You are closer.",
+  "You are coming up.",
+  "You are going outside.",
+  "You are going.",
+  "You are not coming here.",
+  "You are not like that.",
+  "You are not thirsty.",
+  "You are not tired.",
+  "You are not very thirsty.",
+  "You are not.",
+  "You are right here.",
+  "You are that bad.",
+  "You are tired.",
+  "You are up here.",
+  "You are very bad.",
+  "You are very tired.",
+  "You are you.",
+  "You are.",
+  "You bring it closer.",
+  "You bring it right up.",
+  "You clean my computer.",
+  "You clean my glasses.",
+  "You do help.",
+  "You do it.",
+  "You do not like my computer.",
+  "You do not like my nurse.",
+  "You do not like that.",
+  "You do not need help.",
+  "You do not need it.",
+  "You do not need music.",
+  "You do not need that.",
+  "You do okay.",
+  "You do that.",
+  "You feel bad.",
+  "You feel good.",
+  "You feel it.",
+  "You feel very bad.",
+  "You have faith.",
+  "You have family.",
+  "You have glasses like that.",
+  "You have hope.",
+  "You have it good.",
+  "You have it here.",
+  "You have music like that.",
+  "You have my help.",
+  "You have no computer.",
+  "You have success like that.",
+  "You have.",
+  "You here?",
+  "You hope I am closer.",
+  "You hope I am good.",
+  "You hope I am right here.",
+  "You hope I have faith.",
+  "You hope I have my faith.",
+  "You hope it is good.",
+  "You hope it is goodbye.",
+  "You hope my family is closer.",
+  "You hope my family is coming.",
+  "You hope my family is going.",
+  "You hope my family is good.",
+  "You hope my family is here.",
+  "You hope my nurse is closer.",
+  "You hope that.",
+  "You hope they are good.",
+  "You hope they are okay.",
+  "You hope they have faith.",
+  "You hope you are here.",
+  "You hope you have faith.",
+  "You hope you have my faith.",
+  "You like going outside?",
+  "You like it outside?",
+  "You like music?",
+  "You like my computer like that?",
+  "You like my glasses?",
+  "You need it closer.",
+  "You need it here.",
+  "You need it right here.",
+  "You need my faith.",
+  "You need my glasses right here.",
+  "You need my music.",
+  "You need not.",
+  "You need that.",
+  "You what?"
+ ],
+ "qa_val_sentences": [
+  "Bring my family here, please.",
+  "Bring up.",
+  "Coming here.",
+  "Do not do it.",
+  "Do not.",
+  "Do you feel?",
+  "Do you have faith?",
+  "Do you need help?",
+  "Feel it here.",
+  "Feel you?",
+  "Goodbye please.",
+  "Help clean.",
+  "Here it is please.",
+  "Here you are.",
+  "How do you do that here?",
+  "How do you tell it?",
+  "How do you tell?",
+  "I am coming up.",
+  "I am coming.",
+  "I am like you.",
+  "I clean my computer.",
+  "I do not have my faith.",
+  "I do not like my glasses.",
+  "I have no music.",
+  "I hope I do not need it.",
+  "I hope I have good computer.",
+  "I hope it is bad.",
+  "I hope it is good.",
+  "I hope my nurse is coming.",
+  "I hope they are thirsty.",
+  "I hope they do not need glasses.",
+  "I hope you like it.",
+  "I like help.",
+  "Is it going up?",
+  "Is it right?",
+  "Is my music bad?",
+  "Is my nurse very comfortable?",
+  "It is goodbye.",
+  "My family is going.",
+  "My family is my hope.",
+  "My glasses are bad.",
+  "My hope is my success.",
+  "My nurse is that bad.",
+  "My nurse is very tired.",
+  "Need help here?",
+  "No, I do not feel very comfortable.",
+  "Not like you.",
+  "Tell my family hello.",
+  "Tell my family they are hungry.",
+  "That is here.",
+  "They are coming tired.",
+  "They do not.",
+  "They feel hungry.",
+  "They have it good.",
+  "They hope I am okay.",
+  "They hope you have faith.",
+  "They need my hope.",
+  "Very good music.",
+  "What good is it?",
+  "Where are they?",
+  "Where are you, outside?",
+  "Where you like it.",
+  "Yes, I am comfortable.",
+  "Yes, I am good.",
+  "Yes, you.",
+  "You are outside.",
+  "You are very hungry.",
+  "You hope I am okay.",
+  "You like it here?"
+ ],
+ "descriptions": {
+  "Am I closer?": [
+   "Distance confirmation question",
+   "Distance inquiry",
+   "Proximity check"
+  ],
+  "Am I coming up?": [],
+  "Am I going?": [
+   "Asking about travel plans",
+   "Seeking confirmation"
+  ],
+  "Are my glasses bad?": [
+   "Eye health concern inquiry",
+   "Vision concern check",
+   "Glasses clarity question"
+  ],
+  "Are my glasses very good?": [
+   "Evaluating glasses' quality",
+   "Evaluating Glasses Quality",
+   "Seeking Opinion on Vision Aid"
+  ],
+  "Are they coming?": [
+   "Inquiry about presence",
+   "Seeking confirmation of arrival"
+  ],
+  "Are they hungry?": [
+   "Checking if they are hungry",
+   "Check hunger status",
+   "Inquire about appetite"
+  ],
+  "Are they right?": [
+   "Correctness questioned",
+   "Question about correctness"
+  ],
+  "Are you going?": [
+   "Asking about plans to go",
+   "Inquire about intention",
+   "Seek confirmation of presence"
+  ],
+  "Are you good?": [
+   "Checking skill level or availability",
+   "Status inquiry",
+   "Skill verification"
+  ],
+  "Are you it?": [
+   "Is someone watching?"
+  ],
+  "Are you outside?": [
+   "Checking external location",
+   "Checking external presence",
+   "Seeking location status"
+  ],
+  "Bring here.": [
+   "Request for movement",
+   "Item to be brought"
+  ],
+  "Bring it up.": [
+   "Discuss the topic",
+   "Raise the subject",
+   "Introduce the topic"
+  ],
+  "Bring my computer here, please.": [
+   "Move computer to current location",
+   "Request for device relocation"
+  ],
+  "Bring my family here, please.": [
+   "Invite family to visit",
+   "Invite family"
+  ],
+  "Bring my family here.": [
+   "Invite family to visit",
+   "Invite loved ones"
+  ],
+  "Bring my glasses.": [
+   "Request for eyeglasses",
+   "Retrieve my vision aid"
+  ],
+  "Bring up.": [
+   "Introduce the topic",
+   "Raise the matter"
+  ],
+  "Clean here.": [
+   "Clean this area",
+   "Sweep and clean"
+  ],
+  "Clean that up.": [
+   "Sanitize and organize area",
+   "Simplify mess",
+   "Improve appearance"
+  ],
+  "Clean up that.": [
+   "Remove debris promptly"
+  ],
+  "Clean you up.": [
+   "Cleanse and purify",
+   "Sanitize and purify",
+   "Remove dirt and stains"
+  ],
+  "Closer here.": [
+   "Approach this location",
+   "Nearby location emphasized"
+  ],
+  "Coming here.": [
+   "Arrival imminent",
+   "Arrival indication",
+   "Destination approach"
+  ],
+  "Coming outside is good.": [
+   "Enjoy outdoor activity",
+   "Enjoy outdoor",
+   "Benefit from fresh air"
+  ],
+  "Coming outside is very good.": [
+   "Going outside benefits us",
+   "Enjoyment from outdoors",
+   "Positive outdoor experience"
+  ],
+  "Coming up is very good.": [
+   "Upcoming quality significant",
+   "Future positive developments",
+   "Upcoming beneficial changes"
+  ],
+  "Coming up.": [
+   "Upcoming event or idea",
+   "Approaching soon"
+  ],
+  "Computer is no good.": [
+   "Computer ineffective",
+   "Machine malfunction",
+   "Technology failure"
+  ],
+  "Do I have my music?": [
+   "Checking music presence",
+   "Verify music possession",
+   "Check personal items"
+  ],
+  "Do good.": [
+   "Perform beneficial actions",
+   "Promote ethical behavior",
+   "Encourage positive impact"
+  ],
+  "Do i?": [
+   "Self-doubt questioning",
+   "Self-doubt inquiry",
+   "Questioning affirmation"
+  ],
+  "Do it good.": [
+   "Perform with excellence",
+   "Achieve excellence",
+   "Perform superbly"
+  ],
+  "Do it.": [
+   "Execute the task",
+   "Carry out instruction"
+  ],
+  "Do no good.": [
+   "Avoid beneficial actions",
+   "Avoid beneficial outcomes",
+   "Perform negative actions"
+  ],
+  "Do not do it.": [
+   "Avoid the action",
+   "Avoid action",
+   "Prevent occurrence"
+  ],
+  "Do not.": [
+   "Avoid or refrain",
+   "Avoid action",
+   "Prevent activity"
+  ],
+  "Do right.": [
+   "Act ethically",
+   "Act justly",
+   "Perform correctly"
+  ],
+  "Do they have it?": [],
+  "Do they have my glasses?": [
+   "Check personal item location",
+   "Verify possession of accessory"
+  ],
+  "Do they help?": [
+   "Inquiry on support efficacy"
+  ],
+  "Do they need help?": [
+   "Need assistance?",
+   "Seeking assistance indication",
+   "Inquiry on necessity"
+  ],
+  "Do they not?": [
+   "Question about negation",
+   "Question of Negation"
+  ],
+  "Do what please.": [
+   "Follow your desires",
+   "Express freedom of action",
+   "Encourage personal choice"
+  ],
+  "Do you feel good?": [
+   "Feeling assessment question",
+   "Well-being inquiry"
+  ],
+  "Do you feel?": [
+   "Check your feelings",
+   "Inquire about emotional state",
+   "Seek confirmation of sensation"
+  ],
+  "Do you have faith?": [
+   "Belief inquiry",
+   "Seeking belief confirmation",
+   "Inquiry on trust existence"
+  ],
+  "Do you have hope?": [
+   "Inquiry into positive outlook",
+   "Expression of doubt validation"
+  ],
+  "Do you have it coming?": [
+   "Are you deserving of it?",
+   "Question about entitlement",
+   "Inquiry on deservedness"
+  ],
+  "Do you have it here?": [
+   "Check availability locally",
+   "Availability inquiry nearby",
+   "Item presence check local"
+  ],
+  "Do you have my music?": [
+   "Asking about music possession",
+   "Check music possession",
+   "Verify song availability"
+  ],
+  "Do you have success?": [
+   "Inquiry about achievement"
+  ],
+  "Do you like glasses?": [
+   "Glasses preference inquiry",
+   "Seek opinion on preference",
+   "Inquire about liking glasses"
+  ],
+  "Do you like help?": [
+   "Seeking opinion on assistance",
+   "Expression of need confirmation",
+   "Inquiry about preference for aid"
+  ],
+  "Do you like that?": [
+   "Inquiry about preference",
+   "Seeking opinion on preference",
+   "Inquiring about liking"
+  ],
+  "Do you need help?": [
+   "Offering assistance if needed",
+   "Seeking aid indication"
+  ],
+  "Do you need it?": [
+   "Clarify necessity"
+  ],
+  "Do you please?": [
+   "Request for confirmation",
+   "Seeking affirmation"
+  ],
+  "Do you what?": [
+   "Clarify your request",
+   "Seeking clarification",
+   "Questioning understanding"
+  ],
+  "Do you?": [
+   "Request for confirmation or verification"
+  ],
+  "Faith is right here.": [
+   "Belief present",
+   "Verbal affirmation of faith"
+  ],
+  "Family is not okay.": [
+   "Family relationships need improvement",
+   "Relationships need attention"
+  ],
+  "Feel it coming?": [
+   "Predicting upcoming event",
+   "Predicting emotional surge",
+   "Anticipating mood shift"
+  ],
+  "Feel it here.": [
+   "Experience this sensation",
+   "Express internal sensation"
+  ],
+  "Feel it?": [
+   "Experience the moment",
+   "Perceive or not"
+  ],
+  "Feel like success?": [
+   "Perception of achievement",
+   "Achievement assessment",
+   "Personal success evaluation"
+  ],
+  "Feel you?": [
+   "Check if you are okay",
+   "Check understanding",
+   "Seek confirmation"
+  ],
+  "Going good.": [
+   "Progress satisfactory",
+   "Situation positive",
+   "Status is positive"
+  ],
+  "Good faith.": [
+   "Honesty and trustworthiness",
+   "Honesty in agreements",
+   "Trust between parties"
+  ],
+  "Goodbye please.": [
+   "Say farewell politely",
+   "Parting with courtesy",
+   "Expressing farewell politely"
+  ],
+  "Goodbye what?": [
+   "Farewell to something unknown",
+   "Parting question"
+  ],
+  "Goodbye you.": [
+   "Farewell to you",
+   "Parting farewell",
+   "Ending interaction"
+  ],
+  "Have faith.": [
+   "Maintain hope strongly"
+  ],
+  "Have it.": [
+   "Get it now"
+  ],
+  "Have not.": [
+   "Negate existence",
+   "Deny presence",
+   "Refuse occurrence"
+  ],
+  "Hello you.": [
+   "Greeting and acknowledgment",
+   "Greeting invitation",
+   "Addressing audience"
+  ],
+  "Hello, do I need help?": [
+   "Seeking assistance confirmation",
+   "Greetings with inquiry",
+   "Need aid indication"
+  ],
+  "Hello, is help coming?": [
+   "Seeking assistance urgently",
+   "Seeking assistance",
+   "Response needed"
+  ],
+  "Hello, please clean that up.": [
+   "Request for cleanup",
+   "Attention to Sanitation",
+   "Immediate Environmental Tidying"
+  ],
+  "Help clean up.": [
+   "Participation in cleanup"
+  ],
+  "Help clean.": [
+   "Clean up request",
+   "Request for sanitation"
+  ],
+  "Help it.": [
+   "Assist or support it",
+   "Assist request",
+   "Provide aid"
+  ],
+  "Help please.": [
+   "Seek assistance"
+  ],
+  "Help what?": [
+   "Seek clarification urgently",
+   "Clarify request"
+  ],
+  "Here is my family.": [
+   "Introduces family members",
+   "Sharing personal connection",
+   "Displaying relational group"
+  ],
+  "Here is that.": [
+   "Concluding with initial statement",
+   "Handing over earlier discussed object"
+  ],
+  "Here is what?": [],
+  "Here it is please.": [],
+  "Here you are.": [
+   "Providing access",
+   "Handing over item"
+  ],
+  "Hope is coming.": [
+   "Future positive change",
+   "Future positive expectation",
+   "Optimism emerging"
+  ],
+  "Hope is not.": [
+   "Hopelessness expressed"
+  ],
+  "Hope is that good.": [
+   "Goodness of hope",
+   "Positive future expectation"
+  ],
+  "Hope it is.": [
+   "Wish expressed briefly",
+   "Wish expressed succinctly",
+   "Positive expectation conveyed briefly"
+  ],
+  "Hope they are.": [
+   "Desire positive outcome"
+  ],
+  "Hope they do good.": [
+   "Wish for success",
+   "Desire for success"
+  ],
+  "Hope they feel comfortable.": [
+   "Wish for comfort",
+   "Wish for ease",
+   "Desire comfort assurance"
+  ],
+  "Hope they feel good.": [
+   "Wish for positive feelings",
+   "Wish for well-being",
+   "Desire positive feelings"
+  ],
+  "Hope they feel not comfortable.": [
+   "Express discomfort subtly",
+   "Express discomfort",
+   "Induce unease"
+  ],
+  "Hope they feel not hungry.": [
+   "Wish for fullness"
+  ],
+  "Hope they feel okay.": [
+   "Wish for well-being",
+   "Express care about health",
+   "Convey hope for comfort"
+  ],
+  "Hope they feel right.": [
+   "Wish for well-being",
+   "Desire emotional comfort"
+  ],
+  "Hope they help you.": [
+   "Wish for assistance"
+  ],
+  "Hope they help.": [
+   "Wish assistance proves useful",
+   "Wish assistance beneficial",
+   "Desire support useful"
+  ],
+  "Hope you are good.": [
+   "Well-being inquiry",
+   "Positive status check"
+  ],
+  "Hope you are here.": [
+   "Wish you present",
+   "Wish for presence"
+  ],
+  "Hope you are not tired.": [
+   "Wish for well-being"
+  ],
+  "Hope you are okay.": [
+   "Wish for well-being",
+   "Wish well-being expressed"
+  ],
+  "Hope you do.": [
+   "Wish for well-being",
+   "Expresses positive expectation"
+  ],
+  "Hope you feel not thirsty.": [
+   "Wish for hydration relief",
+   "Desire against dehydration"
+  ],
+  "Hope you feel.": [
+   "Wish for well-being",
+   "Convey positive sentiment"
+  ],
+  "Hope you have success.": [
+   "Wish for success",
+   "Wish for achievement",
+   "Desire for prosperity"
+  ],
+  "Hope you have.": [
+   "Wish for positivity",
+   "Well-wishes expressed",
+   "Positive sentiment offered"
+  ],
+  "Hope you like music.": [
+   "Wish for musical enjoyment",
+   "Wish for enjoyment"
+  ],
+  "Hope you like that.": [
+   "Wish for positive reception",
+   "Expression of expectation"
+  ],
+  "How am I going outside?": [
+   "Request for exit method",
+   "Seeking exit method",
+   "Desiring outdoor access"
+  ],
+  "How are they going outside?": [
+   "Status of leaving indoors"
+  ],
+  "How are you here?": [
+   "Inquiry about current status or location",
+   "Inquiring about presence"
+  ],
+  "How are you?": [
+   "Greeting and inquire about well-being",
+   "Inquire well-being"
+  ],
+  "How bad is it going?": [
+   "Condition's severity questioned",
+   "Degree of severity"
+  ],
+  "How clean am I?": [
+   "Cleanliness level assessment",
+   "Personal hygiene level",
+   "Cleanliness assessment question"
+  ],
+  "How clean are my glasses?": [
+   "Glasses' cleanliness level inquiry",
+   "Cleanliness assessment",
+   "Glasses clarity inquiry"
+  ],
+  "How clean are they?": [
+   "Cleanliness level questioned",
+   "Purity level inquiry",
+   "Cleanliness query"
+  ],
+  "How clean are you?": [
+   "Cleanliness level inquiry",
+   "Hygiene level inquiry",
+   "Cleanliness assessment question"
+  ],
+  "How do I feel?": [
+   "Emotional state inquiry",
+   "Self-assessment of emotions",
+   "Expressing emotional state"
+  ],
+  "How do they help?": [
+   "Assistance methods questioned",
+   "Assistance mechanism queried"
+  ],
+  "How do you do it right here?": [
+   "Seeking correct method"
+  ],
+  "How do you do that here?": [
+   "Request for procedure explanation",
+   "Inquire about method",
+   "Seek process explanation"
+  ],
+  "How do you do that please?": [
+   "Request for instructions",
+   "Request for Guidance"
+  ],
+  "How do you do what?": [
+   "Inquiry about skill performance",
+   "Inquire about method",
+   "Seek procedural explanation"
+  ],
+  "How do you have that?": [
+   "Request for method or approach",
+   "Seeking method explanation",
+   "Inquiring about process"
+  ],
+  "How do you tell it?": [],
+  "How do you tell that?": [],
+  "How do you tell?": [],
+  "How good are you?": [
+   "Quality assessment query",
+   "Assessing skill level",
+   "Evaluating proficiency"
+  ],
+  "How hungry am I?": [
+   "Assessing hunger level",
+   "Feeling of hunger assessed",
+   "Determine current appetite level"
+  ],
+  "How hungry is my family?": [
+   "Family's hunger level",
+   "Family hunger level",
+   "Expressing need for food"
+  ],
+  "How hungry is my nurse?": [
+   "Nurse's hunger level questioned",
+   "Inquiry about nurse's hunger"
+  ],
+  "How is it bad?": [
+   "Evaluating negative impact"
+  ],
+  "How is it going?": [
+   "Checking well-being or progress",
+   "Seek status update"
+  ],
+  "How is it right?": [
+   "Rightness evaluation question",
+   "rightness inquiry"
+  ],
+  "How is it?": [],
+  "How is my music?": [
+   "Query about musical quality",
+   "Expression of musical interest",
+   "Seeking feedback on tunes"
+  ],
+  "How is my nurse coming up?": [
+   "Healthcare status inquiry",
+   "Nurse evaluation request"
+  ],
+  "How is that bad?": [
+   "Assessing negative impact",
+   "Questioning harmful nature",
+   "Evaluating adverse consequences"
+  ],
+  "How is that right?": [
+   "Question about righteousness",
+   "Question about justice"
+  ],
+  "How is that?": [],
+  "How they do.": [],
+  "How thirsty is my family?": [
+   "Family's thirst level",
+   "Family's hydration level",
+   "Thirst assessment for relatives"
+  ],
+  "How tired are you?": [
+   "Fatigue level inquiry",
+   "Express fatigue level",
+   "Inquire about exhaustion"
+  ],
+  "How tired is my family?": [
+   "Family fatigue level",
+   "Expressing Weariness",
+   "Tiredness Among Relatives"
+  ],
+  "How tired is my nurse?": [
+   "Nurse's fatigue level",
+   "Fatigue level assessment",
+   "Nurse's energy inquiry"
+  ],
+  "How where?": [
+   "Seeking information on origin"
+  ],
+  "I am coming up.": [
+   "Approaching or arriving soon",
+   "Approaching proximity",
+   "Moving toward location"
+  ],
+  "I am coming.": [
+   "Intend presence"
+  ],
+  "I am going here.": [
+   "Going to this place",
+   "Indicating destination"
+  ],
+  "I am hungry.": [
+   "Expressing hunger",
+   "Express need for food",
+   "Communicate physical state"
+  ],
+  "I am like that clean.": [
+   "Feeling of purity or cleanliness",
+   "Expressing purity",
+   "Reflecting cleanliness"
+  ],
+  "I am like you.": [
+   "Expressing shared identity",
+   "Expressing similarity",
+   "Sharing identity"
+  ],
+  "I am no good.": [
+   "Expressing self-doubt or inadequacy",
+   "Expressing inadequacy",
+   "Conveys self-doubt"
+  ],
+  "I am not good.": [
+   "Expressing inadequacy or limitation",
+   "Expressing inadequacy",
+   "Indicating poor skill"
+  ],
+  "I am not it.": [
+   "Not the subject",
+   "Not belonging",
+   "Exclusion statement"
+  ],
+  "I am not right.": [
+   "Not feeling well",
+   "Feeling incorrect",
+   "Expressing misalignment"
+  ],
+  "I am not very thirsty.": [
+   "Lack of thirst expressed",
+   "Desire for water declined",
+   "Thirst level low"
+  ],
+  "I am that bad.": [
+   "Expressing self-deprecating humor",
+   "Expressing self-deprecation",
+   "Conveys low self-assessment"
+  ],
+  "I am that you.": [
+   "Identity and presence expressed",
+   "Expressing identity",
+   "Conveying sameness"
+  ],
+  "I am very good.": [
+   "Expressing personal capability",
+   "Expresses capability",
+   "Indicates high skill level"
+  ],
+  "I clean it up.": [
+   "Clean the area",
+   "Remove mess"
+  ],
+  "I clean it.": [
+   "Action of cleaning something",
+   "Action of purification",
+   "Maintain cleanliness"
+  ],
+  "I clean my computer.": [
+   "Computer cleaning task",
+   "Maintain device hygiene",
+   "Remove digital clutter"
+  ],
+  "I clean my glasses.": [
+   "Ensure lens cleanliness"
+  ],
+  "I clean up.": [
+   "Task completion"
+  ],
+  "I do feel it.": [
+   "Expressing personal feeling",
+   "Expressing personal sensation",
+   "Conveying internal feeling"
+  ],
+  "I do help.": [
+   "Offering assistance available",
+   "Provides support",
+   "Offers assistance"
+  ],
+  "I do it like that.": [
+   "Describes personal method",
+   "Expresses personal method",
+   "Describes action approach"
+  ],
+  "I do need help.": [
+   "Seeking assistance needed",
+   "Seeking assistance",
+   "Requires support"
+  ],
+  "I do need you.": [
+   "Expression of necessity or dependence",
+   "Expressing dependency",
+   "Conveying necessity"
+  ],
+  "I do not do that.": [
+   "Refusal to perform action",
+   "Refusal to act"
+  ],
+  "I do not feel hungry.": [
+   "Feeling of hunger absent",
+   "Absence of hunger"
+  ],
+  "I do not have glasses.": [
+   "No glasses needed",
+   "Lack of visual aid",
+   "No corrective lenses"
+  ],
+  "I do not have my faith.": [
+   "Lack of religious belief",
+   "Lacks spiritual conviction",
+   "Missing belief"
+  ],
+  "I do not have my glasses.": [
+   "Lacks corrective lenses for vision",
+   "Lacks corrective vision aid",
+   "Missing reading assistance device"
+  ],
+  "I do not hope it is goodbye.": [
+   "Wish for continued connection",
+   "Persistent connection desired",
+   "Endurance over separation"
+  ],
+  "I do not like my glasses here.": [
+   "Dislikes current glasses",
+   "Wants different glasses",
+   "Dislikes current lenses"
+  ],
+  "I do not like my glasses.": [
+   "Dislikes current glasses",
+   "Expresses dissatisfaction with vision aid"
+  ],
+  "I do not need help.": [
+   "Asserting self-sufficiency"
+  ],
+  "I do not need it.": [
+   "No immediate requirement",
+   "Refusal of requirement",
+   "Unnecessary item"
+  ],
+  "I feel bad here.": [
+   "Negative feeling present",
+   "Negative emotional state",
+   "Uncomfortable situation"
+  ],
+  "I feel good here.": [
+   "Feeling positive in current environment",
+   "Expressing positive sentiment",
+   "Communicating well-being"
+  ],
+  "I feel it.": [
+   "Expressing personal sensation",
+   "Conveying internal state",
+   "Sharing current feeling"
+  ],
+  "I feel like it is.": [
+   "Feeling uncertain about situation",
+   "Expressing personal perception",
+   "Conveying internal state vaguely"
+  ],
+  "I feel like that.": [
+   "Expressing personal sentiment",
+   "Expressing internal state",
+   "Conveying personal sensation"
+  ],
+  "I feel okay.": [
+   "Feeling moderately well",
+   "Subjective well-being",
+   "Mild contentment expressed"
+  ],
+  "I feel right.": [
+   "Feeling positive or correct",
+   "Expressing well-being",
+   "Conveying emotional state"
+  ],
+  "I feel very good.": [
+   "Feeling positive",
+   "Expressing positive well-being"
+  ],
+  "I feel very tired.": [
+   "Communicating exhaustion"
+  ],
+  "I feel you.": [
+   "Empathy and understanding expressed",
+   "Empathy expressed",
+   "Connection acknowledged"
+  ],
+  "I have faith.": [
+   "Belief and trust exist",
+   "Belief holds strong",
+   "Trusting in unseen"
+  ],
+  "I have glasses like that.": [
+   "Wearing similar eyeglasses",
+   "Wearing similar glasses",
+   "Describing visual aid style"
+  ],
+  "I have glasses.": [
+   "Wears corrective lenses",
+   "Wearing corrective lenses",
+   "Vision assistance device"
+  ],
+  "I have hope.": [
+   "Future positivity",
+   "Enduring optimism"
+  ],
+  "I have it.": [
+   "Possession confirmed",
+   "Possession asserted"
+  ],
+  "I have no faith.": [
+   "Lack of belieftrust",
+   "Lack of belief",
+   "No trust"
+  ],
+  "I have no help.": [
+   "Seeking assistance denied",
+   "Isolation from support"
+  ],
+  "I have no hope.": [
+   "Despair and resignation",
+   "Feeling of despair",
+   "Lack of optimism"
+  ],
+  "I have no music.": [
+   "No musical content available",
+   "Lack of musical content",
+   "Expressing absence of tunes"
+  ],
+  "I have no success.": [
+   "Failure to achieve results",
+   "Failure experienced",
+   "No achievement reported"
+  ],
+  "I have that right.": [
+   "Stating rights affirmation"
+  ],
+  "I have that.": [
+   "Possession confirmed",
+   "Possession indicated succinctly"
+  ],
+  "I have you clean.": [
+   "Sanitation directive issued"
+  ],
+  "I have you here.": [
+   "Establishing presence or attention",
+   "Asserting presence",
+   "Conveying attention"
+  ],
+  "I help tired nurse.": [
+   "Support exhausted healthcare worker",
+   "Support for exhausted healthcare worker",
+   "Assistance to fatigued professional"
+  ],
+  "I hope I am not here.": [
+   "Desire for absence",
+   "Desires absence",
+   "Avoids presence"
+  ],
+  "I hope I am thirsty.": [
+   "Desire for hydration",
+   "Expressing thirst expectation"
+  ],
+  "I hope I do not need it.": [
+   "Hope for unnecessary use",
+   "Future uncertainty expression",
+   "Avoidance desire statement"
+  ],
+  "I hope I do not need my computer.": [
+   "Hope avoids using computer",
+   "Avoiding dependency"
+  ],
+  "I hope I feel good.": [
+   "Desire for well-being",
+   "Desire for wellness",
+   "Expression of health wish"
+  ],
+  "I hope I have good computer.": [
+   "Desire for reliable technology",
+   "Desires functional technology",
+   "Expresses optimism about device"
+  ],
+  "I hope I have good family.": [
+   "Wish for loving family",
+   "Wish for familial happiness",
+   "Desire strong family bonds"
+  ],
+  "I hope I have good nurse.": [
+   "Wish for skilled healthcare provider",
+   "Wish for skilled caregiver",
+   "Desire competent medical support"
+  ],
+  "I hope I have nurse.": [
+   "Hope expressed for nursing role",
+   "Hope for assistance"
+  ],
+  "I hope I have very good nurse.": [
+   "Wish for excellent nursing care",
+   "Expresses Hope For Skilled Attendant"
+  ],
+  "I hope it is bad.": [
+   "Desire for negative outcome",
+   "Desire for Adversity"
+  ],
+  "I hope it is going.": [
+   "Hope for current well-being",
+   "Expressing well-being",
+   "Conveying optimism about situation"
+  ],
+  "I hope it is good.": [
+   "Wish for positive outcome",
+   "Wish for quality",
+   "Expresses positive expectation"
+  ],
+  "I hope it is here.": [
+   "Desire for presenceconfirmation",
+   "Desire for presence",
+   "Expectation of arrival"
+  ],
+  "I hope it is success.": [
+   "Desire for successful outcome",
+   "Desire for achievement",
+   "Expression of positive outcome"
+  ],
+  "I hope it is.": [
+   "Expression of hope",
+   "Expression of wish"
+  ],
+  "I hope my family is thirsty.": [
+   "Express desire for drink",
+   "Hope family desires liquid"
+  ],
+  "I hope my nurse is coming.": [
+   "Wish for healthcare provider",
+   "Nurse expected soon",
+   "Desire assistance arriving"
+  ],
+  "I hope they are closer.": [
+   "Desire for proximity",
+   "Expression of closeness wish",
+   "Hope for nearness"
+  ],
+  "I hope they are going.": [
+   "Hope expressed for their going",
+   "Expressing a wish"
+  ],
+  "I hope they are right.": [
+   "Desire for accurate prediction",
+   "Expression of hopefulness"
+  ],
+  "I hope they are thirsty.": [
+   "Hope for thirst satisfaction",
+   "Induce Thirst Wish"
+  ],
+  "I hope they do it.": [
+   "Desire for action implementation",
+   "Desire for action",
+   "Expression of wish"
+  ],
+  "I hope they do not need glasses.": [
+   "Wish for good vision",
+   "Avoidance of necessity"
+  ],
+  "I hope they do not need my family.": [
+   "Hope for family's safety",
+   "Family safety concern",
+   "Hope for well-being"
+  ],
+  "I hope they feel good.": [
+   "Wish for positive feelings",
+   "Wish for Positive Emotions",
+   "Desire Good Feelings"
+  ],
+  "I hope they need it.": [
+   "Hope for necessity",
+   "Desire for necessity",
+   "Hope for requirement"
+  ],
+  "I hope they need my computer.": [
+   "Desire for usage",
+   "Expression of hope"
+  ],
+  "I hope they need my faith.": [
+   "Desire validation through faith",
+   "Seek necessity of trust"
+  ],
+  "I hope they need my music.": [
+   "Expression of hope"
+  ],
+  "I hope you are closer.": [
+   "Wish for proximity",
+   "Desire for proximity",
+   "Expression of closeness wish"
+  ],
+  "I hope you are going.": [
+   "Hope for your well-being",
+   "Expressing a wish",
+   "Conveying a hope"
+  ],
+  "I hope you are not here.": [
+   "Expressing absence desire",
+   "Conveying non-presence wish"
+  ],
+  "I hope you do not need glasses.": [],
+  "I hope you do not need my computer.": [
+   "Expression of Wish",
+   "Avoidance of Disruption"
+  ],
+  "I hope you do not need my faith.": [
+   "Hope expressed; faith unnecessary",
+   "Concern for independence"
+  ],
+  "I hope you do not need my family.": [
+   "Hope no family assistance needed",
+   "Expressing concern for independence",
+   "Avoiding dependency worries"
+  ],
+  "I hope you do okay.": [
+   "Wish for well-being",
+   "Expresses good fortune"
+  ],
+  "I hope you have faith.": [
+   "Expressing trust and confidence",
+   "Expressing trust belief",
+   "Encouraging spiritual confidence"
+  ],
+  "I hope you have hope.": [
+   "Expressing a wish for optimism",
+   "Encouraging positive outlook"
+  ],
+  "I hope you have it.": [
+   "Expressing a wish",
+   "Conveying a desire"
+  ],
+  "I hope you have my faith.": [
+   "Expressing trust and confidence",
+   "Expressing trust belief"
+  ],
+  "I hope you have my family.": [
+   "Expressing familial love and inclusion",
+   "Convey care and support"
+  ],
+  "I hope you have nurse.": [
+   "Wish for health support"
+  ],
+  "I hope you have.": [
+   "Wish expressed for well-being",
+   "Wish expressed"
+  ],
+  "I hope you like it okay?": [
+   "Hope for positive reception",
+   "Wish for approval",
+   "Expression of hope"
+  ],
+  "I hope you like it.": [
+   "Expression of desire for approval",
+   "Expressing a wish for approval",
+   "Conveying positive expectation"
+  ],
+  "I hope you like my music.": [
+   "Expresses desire for listener's approval of music",
+   "Shares creative work"
+  ],
+  "I hope you like that.": [
+   "Expression of desire for approval",
+   "Expressing a wish for approval",
+   "Conveying positive expectation"
+  ],
+  "I like help.": [
+   "Seeking assistance or support",
+   "Seeking assistance"
+  ],
+  "I like how comfortable my family is.": [
+   "Family comfort appreciated",
+   "Expressing personal satisfaction",
+   "Homesickness or contentment"
+  ],
+  "I like how comfortable my nurse is.": [
+   "Nurse's comfort appreciated",
+   "Positive interaction noted"
+  ],
+  "I like how comfortable you are.": [
+   "Comfort level appreciated",
+   "Expressing comfort appreciation",
+   "Highlighting ease in interaction"
+  ],
+  "I like how they tell it.": [
+   "Enjoyment of storytelling style",
+   "Expresses appreciation for narrative style",
+   "Comments on storytelling approach positively"
+  ],
+  "I like music.": [
+   "Enjoyment of musical sounds",
+   "Expresses musical preference",
+   "Shares enjoyment of sounds"
+  ],
+  "I like my computer.": [
+   "Enjoyment of personal technology",
+   "Expresses preference for device",
+   "Desires technological companion"
+  ],
+  "I like my glasses like that.": [
+   "Personal preference for glasses style",
+   "Desired glasses position",
+   "Personal style preference"
+  ],
+  "I like my music like that.": [
+   "Personal music preference expressed",
+   "Expresses musical preference",
+   "Describes liking style"
+  ],
+  "I like my music.": [
+   "Expresses musical preference",
+   "Shares enjoyment in sounds"
+  ],
+  "I like that.": [
+   "Expresses personal approval or enjoyment",
+   "Expresses personal approval",
+   "Shares positive sentiment"
+  ],
+  "I need faith, bring it.": [
+   "Seek and demand belief",
+   "Seek belief delivery"
+  ],
+  "I need glasses.": [
+   "Need visual assistance",
+   "Vision correction required",
+   "Need optical assistance"
+  ],
+  "I need help.": [
+   "Seeking assistance needed",
+   "Seek assistance",
+   "Require support"
+  ],
+  "I need music.": [
+   "Request for musical accompaniment",
+   "Request for auditory accompaniment",
+   "Expression of musical desire"
+  ],
+  "I need my computer right here.": [
+   "Immediate access required",
+   "Computer needed nearby",
+   "Quick retrieval necessary"
+  ],
+  "I need my glasses right here.": [
+   "Vision correction required now",
+   "Immediate visual aid needed"
+  ],
+  "I need my hope.": [
+   "Expressing need for optimism",
+   "Seeking optimism",
+   "Desire for positivity"
+  ],
+  "I need my music right here.": [
+   "Desire for audio proximity",
+   "Music essential now",
+   "Immediate sound needed"
+  ],
+  "I need my nurse.": [
+   "Request for nursing assistance",
+   "Request for healthcare assistance",
+   "Need nursing care"
+  ],
+  "I need very good faith.": [
+   "Need strong trust",
+   "Express trust necessity",
+   "Request honest assurance"
+  ],
+  "I tell you I am hungry.": [
+   "Expresses hunger",
+   "Communicates need for food",
+   "States appetite"
+  ],
+  "I tell you I am thirsty.": [
+   "Expresses desire for water",
+   "Expresses thirst",
+   "Communicates need for water"
+  ],
+  "I tell you I feel comfortable.": [
+   "Expresses personal ease",
+   "Communicates sense of comfort"
+  ],
+  "I tell you I feel hungry.": [
+   "Expresses feeling of hunger",
+   "Expresses physical sensation",
+   "Communicates hunger state"
+  ],
+  "I tell you my family is comfortable.": [
+   "Family financial comfort expressed",
+   "Expresses familial ease",
+   "Shares personal contentment"
+  ],
+  "I tell you my family is not comfortable.": [
+   "Family discomfort expressed",
+   "Expresses familial discomfort",
+   "Communicates personal unease"
+  ],
+  "I tell you my family is not hungry.": [
+   "Communicates family satisfaction",
+   "States absence of hunger",
+   "Shares meal status"
+  ],
+  "I tell you my family is not thirsty.": [
+   "Family not needing water",
+   "Communicating household hydration status",
+   "Sharing absence of thirst"
+  ],
+  "I tell you my nurse is not comfortable.": [
+   "Nurse expresses discomfort",
+   "Expresses nursing discomfort",
+   "Communicates health aide unease"
+  ],
+  "I tell you my nurse is thirsty.": [
+   "Nurse needs water",
+   "Expresses nurse's thirst",
+   "Communicates need for water"
+  ],
+  "Is it comfortable?": [
+   "Comfort level inquiry",
+   "Assessing comfort level",
+   "Evaluating ease sensation"
+  ],
+  "Is it coming outside?": [
+   "Outside conditions inquiry",
+   "Prediction for outdoors"
+  ],
+  "Is it going up?": [
+   "Price trend inquiry",
+   "Query about ascent",
+   "Request for elevation status"
+  ],
+  "Is it going?": [
+   "Query about movement or progress",
+   "Event progression inquiry"
+  ],
+  "Is it not?": [
+   "Is this not so?"
+  ],
+  "Is it right?": [],
+  "Is it that bad?": [
+   "Query about severity",
+   "Seek confirmation of issue"
+  ],
+  "Is it that good?": [
+   "Query about quality",
+   "Seeking opinion on excellence",
+   "Expression of doubt"
+  ],
+  "Is it that?": [
+   "Question about assumption"
+  ],
+  "Is it you?": [
+   "Question about identity",
+   "Inquiry on presence"
+  ],
+  "Is my family coming closer?": [
+   "Family proximity inquiry",
+   "Close familial presence query",
+   "Relatives nearness check"
+  ],
+  "Is my family going outside?": [
+   "Family planning to go outside"
+  ],
+  "Is my family good?": [
+   "Family well-being questioned",
+   "Family well-being inquiry",
+   "Personal relationship evaluation"
+  ],
+  "Is my family okay?": [
+   "Family safety concern",
+   "Worry about loved ones",
+   "Inquiry on family safety"
+  ],
+  "Is my family very comfortable?": [
+   "Family comfort level questioned",
+   "Family comfort level",
+   "Personal familial security"
+  ],
+  "Is my music bad?": [
+   "Seeking opinion on music quality",
+   "Seeking musical assessment",
+   "Expressing doubt about composition"
+  ],
+  "Is my nurse closer?": [
+   "Patient inquiry about nurse proximity",
+   "Patient inquiry about caregiver proximity",
+   "Seeking nurse's location"
+  ],
+  "Is my nurse thirsty?": [
+   "Nurse's hydration status queried",
+   "Check nurse's hydration",
+   "Inquire about nurse's thirst"
+  ],
+  "Is my nurse very comfortable?": [
+   "Patient comfort inquiry",
+   "Patient's comfort inquiry"
+  ],
+  "It is bad.": [
+   "Negative evaluation",
+   "Negative assessment"
+  ],
+  "It is coming here.": [
+   "Event approaching location",
+   "Movement towards location",
+   "Approach being indicated"
+  ],
+  "It is coming right up.": [
+   "Upcoming event or information",
+   "Upcoming event",
+   "Soon to begin"
+  ],
+  "It is going outside.": [
+   "Going outdoors",
+   "Leave indoor space",
+   "Engage outdoor environment"
+  ],
+  "It is goodbye.": [
+   "Farewell or departure notification",
+   "Farewell message conveyed",
+   "Leaving statement expressed"
+  ],
+  "It is not goodbye.": [
+   "Continued connection or reunion",
+   "Final farewell avoided",
+   "Continued relationship implied"
+  ],
+  "It is not it.": [
+   "Not what it seems",
+   "Denial of identity",
+   "Rejection of equivalence"
+  ],
+  "It is that bad.": [
+   "Condition highly unsatisfactory",
+   "State seriously negative"
+  ],
+  "It is that good.": [
+   "Exceeds expectations significantly",
+   "Expresses high satisfaction",
+   "Conveys strong approval"
+  ],
+  "It is what they have.": [
+   "Outcome of their efforts",
+   "Essence declared briefly"
+  ],
+  "It is what you have.": [
+   "Core essence defined",
+   "Core existence defined",
+   "Essence of possession conveyed"
+  ],
+  "Like it please.": [
+   "Express approval or liking",
+   "Express approval gently"
+  ],
+  "Music is good.": [
+   "Music has positive effects",
+   "Art enhances well-being",
+   "Good influences mood positively"
+  ],
+  "Music is here.": [
+   "Music exists",
+   "Artistic presence announced",
+   "Sound introduces itself"
+  ],
+  "Music please.": [
+   "Play background music",
+   "Request for auditory entertainment",
+   "Desire for musical background"
+  ],
+  "My computer is not clean.": [
+   "Computer needs cleaning",
+   "Software requires updating"
+  ],
+  "My computer is not good.": [
+   "Device performance unsatisfactory",
+   "Machine functionality poor"
+  ],
+  "My faith is good.": [
+   "Personal belief affirmed",
+   "Belief affirmation",
+   "Spiritual confidence expressed"
+  ],
+  "My faith is right here.": [
+   "Personal belief grounded",
+   "Inner conviction located"
+  ],
+  "My faith is very good.": [
+   "Personal spiritual conviction strong",
+   "Expressing spiritual well-being",
+   "Conveying personal belief strength"
+  ],
+  "My family is clean.": [
+   "Cleanliness within household stressed"
+  ],
+  "My family is coming here.": [
+   "Family visiting soon",
+   "Family visit announcement",
+   "Intimate group arrival notice"
+  ],
+  "My family is coming outside.": [
+   "Family going outdoors",
+   "Family outdoors",
+   "Invitation to join"
+  ],
+  "My family is going.": [
+   "Family travel plan announced",
+   "Intent of travel shared"
+  ],
+  "My family is hungry.": [
+   "Family needs food",
+   "Express need for food",
+   "Indicate hunger within kin"
+  ],
+  "My family is my faith.": [
+   "Family as core belief system",
+   "Core Belief System"
+  ],
+  "My family is my hope.": [
+   "Core support system",
+   "Source of optimism",
+   "Foundation for future"
+  ],
+  "My family is not going outside.": [
+   "Family remains indoors",
+   "Homebody preference"
+  ],
+  "My family is not hungry.": [
+   "Family satiety status",
+   "No hunger here"
+  ],
+  "My family is not okay.": [
+   "Family facing difficulties",
+   "Family situation distress",
+   "Communication of hardship"
+  ],
+  "My family is not tired.": [
+   "Not fatigued household"
+  ],
+  "My family is not very hungry.": [
+   "Family appetite low",
+   "Family hunger level low",
+   "Indicates reduced appetite collectively"
+  ],
+  "My family is right outside.": [
+   "Family present nearby",
+   "Express familial proximity",
+   "Indicate immediate relatives outside"
+  ],
+  "My family is very hungry.": [
+   "Family needs food",
+   "Expresses strong appetite",
+   "Family requires food"
+  ],
+  "My glasses are bad.": [
+   "Need vision correction",
+   "Sight impairment notice",
+   "Vision clarity issue"
+  ],
+  "My glasses are not clean.": [
+   "Glasses need cleaning",
+   "State need for cleaning",
+   "Indicate visual aid imperfection"
+  ],
+  "My glasses are right here.": [
+   "Location of glasses specified",
+   "Indicates current location"
+  ],
+  "My hope is good.": [
+   "Hope expressed positively",
+   "Positive future expectation",
+   "Hopeful sentiment expressed"
+  ],
+  "My hope is my success.": [
+   "Expressing future achievement\u613f\u671b\u4e0e\u6210\u5c31\u8868\u8fbe",
+   "Conveying personal aspiration\u4e2a\u4eba\u62b1\u8d1f\u4f20\u8fbe",
+   "Intent of positive outcome\u79ef\u6781\u7ed3\u679c\u610f\u56fe"
+  ],
+  "My music is here.": [
+   "Music presence expressed",
+   "Expressing musical presence",
+   "Sharing auditory creation"
+  ],
+  "My music is my hope.": [
+   "Music as solace",
+   "Expression of optimism",
+   "Creative hopefulness"
+  ],
+  "My music is not okay.": [
+   "Music needs improvement",
+   "Expressing musical dissatisfaction"
+  ],
+  "My music is okay.": [
+   "Personal musical assessment",
+   "Expresses musical satisfaction",
+   "Conveys moderate skill"
+  ],
+  "My nurse is coming here.": [
+   "Health Professional Scheduled"
+  ],
+  "My nurse is coming outside.": [
+   "Nurse leaving indoor area",
+   "Person Invoking Nurse Assistance",
+   "Individual Notifying Caretaker Location Change"
+  ],
+  "My nurse is going outside.": [
+   "Nurse leaves premises",
+   "Person leaves area",
+   "Nurse exits building"
+  ],
+  "My nurse is going.": [
+   "Nurse leaving duty",
+   "Person Leaving Role",
+   "Healthcare Provider Exits"
+  ],
+  "My nurse is like that.": [
+   "Nurse behaves similarly",
+   "Compares professional role"
+  ],
+  "My nurse is not good.": [
+   "Nurse provides poor care",
+   "Healthcare quality concern",
+   "Nurse competence issue"
+  ],
+  "My nurse is not like that.": [
+   "Nurse behavior contrast"
+  ],
+  "My nurse is not outside.": [
+   "Nurse absent outdoors",
+   "Person absent from location"
+  ],
+  "My nurse is not right.": [
+   "Nurse's competence questioned",
+   "Healthcare concern expressed"
+  ],
+  "My nurse is not very tired.": [
+   "Nurse's energy status"
+  ],
+  "My nurse is that bad.": [
+   "Nurse provides poor care",
+   "Negative assessment of healthcare provider",
+   "Critical opinion about nurse's performance"
+  ],
+  "My nurse is thirsty.": [
+   "Nurse needs water",
+   "Thirst reported by nurse"
+  ],
+  "My nurse is very good.": [
+   "Nurse provides excellent care",
+   "Healthcare provider excellence"
+  ],
+  "My nurse is very tired.": [
+   "Nurse needs rest",
+   "Healthcare provider exhaustion",
+   "Fatigue among caregivers"
+  ],
+  "My success is closer.": [
+   "Success nearer",
+   "Achievement nears",
+   "Progress closing"
+  ],
+  "Need help here?": [
+   "Seek assistance needed",
+   "Seek assistance"
+  ],
+  "No help please.": [
+   "Do not assist",
+   "Refuse aid"
+  ],
+  "No music here.": [
+   "Silence, no sound",
+   "Silence desired",
+   "Absence of sound"
+  ],
+  "No, I am not hungry.": [
+   "Decline food offer",
+   "Express satiety",
+   "Indicate lack appetite"
+  ],
+  "No, I do not feel comfortable.": [
+   "Expression of discomfort",
+   "Expressing unease clearly"
+  ],
+  "No, I do not feel very comfortable.": [
+   "Expression of discomfort",
+   "Expressing discomfort"
+  ],
+  "No, it is not goodbye.": [
+   "Continuing, not ending relationship",
+   "Persistent connection maintained",
+   "Final farewell rejected"
+  ],
+  "No, my family is not going outside.": [
+   "Family remaining indoors",
+   "Denial of outing",
+   "Stay inside choice"
+  ],
+  "No, my nurse is not coming here.": [
+   "Refusal of Presence",
+   "Negative Response"
+  ],
+  "No, they are not going up.": [
+   "Movement not occurring\u5411\u4e0a\u4e0d\u4e0b",
+   "Negative response",
+   "Directional denial"
+  ],
+  "No, they are not going.": [
+   "Denial of movement",
+   "Refusal to go",
+   "Negative response"
+  ],
+  "Not bad, right?": [
+   "Good enough, isn't it?",
+   "Assessing Positive Perception",
+   "Evaluating Mild Approval"
+  ],
+  "Not good.": [
+   "Negative evaluation",
+   "Negative assessment"
+  ],
+  "Not like that.": [
+   "Different approach desired",
+   "Incorrect method rejected",
+   "Different context mentioned"
+  ],
+  "Not like you.": [
+   "Unlike you",
+   "Unlike expected",
+   "Different approach"
+  ],
+  "Not music.": [
+   "Denial of melody",
+   "Rejection of harmony"
+  ],
+  "Not right.": [
+   "Incorrect or wrong",
+   "Incorrect situation",
+   "Wrong decision"
+  ],
+  "Not tired.": [
+   "Not feeling sleepy",
+   "Energy levels high",
+   "Awake and alert"
+  ],
+  "Not very bad.": [
+   "Slightly satisfactory",
+   "Somewhat satisfactory",
+   "Moderate approval"
+  ],
+  "Nurse is here.": [
+   "Healthcare provider present",
+   "Healthcare presence announced",
+   "Personnel arrived notification"
+  ],
+  "Nurse is not okay.": [
+   "Healthcare worker unwell",
+   "Nurse experiencing distress"
+  ],
+  "Okay, how is it?": [
+   "Checking status or response",
+   "Seeking status update",
+   "Inquiring about condition"
+  ],
+  "Okay, please.": [],
+  "Okay, yes.": [
+   "Agreement and confirmation",
+   "Agreement confirmed"
+  ],
+  "Outside help.": [
+   "External assistance needed",
+   "Support from others",
+   "Collaboration required"
+  ],
+  "Please bring.": [
+   "Request for bringing",
+   "Request for Action",
+   "Bring Item Needed"
+  ],
+  "Please clean my glasses.": [
+   "Request for glass cleaning",
+   "Request for cleaning"
+  ],
+  "Please do it right.": [
+   "Perform correctly",
+   "Correctly execute",
+   "Achieve accuracy"
+  ],
+  "Please do not feel bad.": [
+   "Avoid negative self-perception",
+   "Avoid negative emotions",
+   "Provide reassurance gently"
+  ],
+  "Please do.": [
+   "Perform the task requested",
+   "Request for action"
+  ],
+  "Please have faith.": [
+   "Believe confidently",
+   "Believe confidently requested",
+   "Trust encouraged gently"
+  ],
+  "Please no, not like that.": [
+   "Request for different method"
+  ],
+  "Please tell my family I am comfortable.": [
+   "Convey comfort to family",
+   "Convey well-being to relatives",
+   "Express personal comfort status"
+  ],
+  "Please tell my family I need it.": [
+   "Convey necessity to family",
+   "Convey necessity to relatives",
+   "Request familial awareness of need"
+  ],
+  "Please tell my family I need my computer.": [
+   "Relay necessity for computer",
+   "Transmit necessity for device",
+   "Convey requirement to relatives"
+  ],
+  "Please tell my nurse I am going up.": [
+   "Request for nurse notification",
+   "Going Up Indication Needed",
+   "Patient's Ascension Notification"
+  ],
+  "Please tell my nurse I am okay.": [
+   "Convey well-being to healthcare provider",
+   "Communicate status to nursing staff"
+  ],
+  "Please tell my nurse I am tired.": [
+   "Request for nurse to know patient is tired",
+   "Express fatigue to healthcare provider",
+   "Request nurse's attention for comfort"
+  ],
+  "Please tell my nurse goodbye.": [
+   "Say farewell to my nurse",
+   "Express farewell request",
+   "Communicate departure message"
+  ],
+  "Please tell my nurse.": [
+   "Request for message to nurse",
+   "Request information communicated"
+  ],
+  "Please, I need it.": [
+   "Request for assistance needed",
+   "Express urgent requirement"
+  ],
+  "Please, do not bring.": [
+   "Avoid bringing",
+   "Prohibit bringing items",
+   "Prevent bringing objects"
+  ],
+  "Please, is it closer?": [
+   "Seeking confirmation on proximity",
+   "Inquiring about closeness",
+   "Desiring shorter distance information"
+  ],
+  "Right outside.": [
+   "Location beyond entrance",
+   "Immediate surroundings"
+  ],
+  "Tell my family I am comfortable.": [
+   "Convey comfort to family",
+   "Convey personal comfort level",
+   "Transmit sense of ease"
+  ],
+  "Tell my family I am not comfortable.": [
+   "Convey discomfort to family",
+   "Request familial awareness of distress"
+  ],
+  "Tell my family I do not feel thirsty.": [
+   "Convey non-thirst condition",
+   "Family update on hydration"
+  ],
+  "Tell my family I feel comfortable.": [
+   "Convey comfort to family",
+   "Express safety to relatives",
+   "Convey ease to kin"
+  ],
+  "Tell my family hello.": [
+   "Greet family on my behalf",
+   "Convey greeting to relatives",
+   "Transmit message to family members"
+  ],
+  "Tell my family they are hungry.": [
+   "Communicate hunger to family",
+   "Convey hunger to relatives",
+   "Inform family about appetite"
+  ],
+  "Tell my family they are not comfortable.": [
+   "Express discomfort to family",
+   "Convey discomfort to family",
+   "Communicate unease to relatives"
+  ],
+  "Tell my family they are thirsty.": [
+   "Relay message about family's thirst",
+   "Convey thirst to relatives",
+   "Communicate family's desire for water"
+  ],
+  "Tell my family they do not feel hungry.": [
+   "Communicate family hunger absence",
+   "Express stomachs not empty",
+   "Inform lack of appetite"
+  ],
+  "Tell my family you do not feel thirsty.": [
+   "Express lack of thirst to family",
+   "Convey non-thirst condition",
+   "Relay lack of thirst\u611f\u6027\u7406\u89e3"
+  ],
+  "Tell my nurse I am not hungry.": [
+   "Express dietary preference"
+  ],
+  "Tell my nurse I do not feel comfortable.": [
+   "Request for nurse, express discomfort",
+   "Express discomfort",
+   "Request nurse assistance"
+  ],
+  "Tell my nurse I do not feel hungry.": [
+   "Request for nurse regarding food preference",
+   "Communicate lack of appetite"
+  ],
+  "Tell my nurse I do not feel thirsty.": [
+   "Patient not feeling thirsty",
+   "Express non-thirst condition",
+   "Communicate thirst absence"
+  ],
+  "Tell my nurse goodbye.": [
+   "Say farewell to nurse",
+   "Convey farewell request",
+   "Communicate exit instruction"
+  ],
+  "Tell my nurse you are comfortable.": [
+   "Express comfort to nurse",
+   "Express comfort status",
+   "Communicate ease to nurse"
+  ],
+  "Tell my nurse you are not comfortable.": [
+   "Express discomfort to nurse",
+   "Express discomfort",
+   "Communicate unease to nurse"
+  ],
+  "Tell my nurse you feel thirsty.": [
+   "Request for nurse to know thirst",
+   "Express thirst to nurse",
+   "Communicate need for water"
+  ],
+  "That is closer.": [
+   "Distance reduced",
+   "Nearest point indicated"
+  ],
+  "That is good.": [
+   "Positive assessment given",
+   "Affirmative statement"
+  ],
+  "That is here.": [
+   "Location assertion",
+   "Point of reference",
+   "Existence indication"
+  ],
+  "That is like music.": [
+   "Experience akin to musicality",
+   "Expressive sound comparison",
+   "Aesthetic analogy given"
+  ],
+  "That is like success.": [
+   "Definition of success described",
+   "Achievement comparison metaphor",
+   "Success analogy described"
+  ],
+  "That is not bad.": [
+   "Expressing mild approval",
+   "Expresses unexpected approval"
+  ],
+  "That is not comfortable.": [
+   "Expression of discomfort",
+   "Indication of Unpleasantness"
+  ],
+  "That is not it.": [
+   "Not what you mean",
+   "Incorrect response given",
+   "Not what I meant"
+  ],
+  "That is not okay.": [
+   "Behavior unacceptable",
+   "Expressing disapproval",
+   "Violation noted"
+  ],
+  "That is okay.": [
+   "Acceptable, no problem",
+   "Acceptance given",
+   "Matter dismissed"
+  ],
+  "That is very comfortable.": [
+   "Comfortable experience noted",
+   "Expressing comfort level",
+   "Indicating pleasant sensation"
+  ],
+  "That it is not.": [
+   "Negation asserted",
+   "Rejection of statement"
+  ],
+  "That you need.": [
+   "Need communicated",
+   "Express necessity",
+   "Convey requirement"
+  ],
+  "That you.": [
+   "Confirming understanding",
+   "Conveying agreement briefly",
+   "Expressing affirmation succinctly"
+  ],
+  "They are bad.": [
+   "Negative evaluation expressed",
+   "Expressing negativity",
+   "Conveying poor quality"
+  ],
+  "They are coming tired.": [
+   "People arriving exhausted",
+   "Fatigue among arrivals",
+   "Coming with exhaustion"
+  ],
+  "They are not clean.": [
+   "State of cleanliness",
+   "Indicate dirtiness"
+  ],
+  "They are not going outside.": [
+   "People remain indoors",
+   "Inside preference",
+   "External avoidance"
+  ],
+  "They are not good.": [
+   "Not satisfactory",
+   "Negative assessment",
+   "Quality lacking"
+  ],
+  "They are not like that.": [
+   "Difference in behavior",
+   "Different entities"
+  ],
+  "They are not thirsty.": [
+   "Not experiencing thirst",
+   "State lack of thirst",
+   "Indicate absence of desire"
+  ],
+  "They are very bad.": [
+   "Severe negative evaluation",
+   "Expressing negative quality"
+  ],
+  "They are you.": [
+   "Identity assertion",
+   "Expressing identity confusion",
+   "Asserting reciprocal relationship"
+  ],
+  "They do have it.": [
+   "It exists",
+   "Possession Confirmation",
+   "Existence Assertion"
+  ],
+  "They do here.": [
+   "Actions occur locally",
+   "Existence Confirmation"
+  ],
+  "They do it like that.": [
+   "Method of action described",
+   "Describes a method",
+   "Indicates a practice"
+  ],
+  "They do it.": [
+   "Action performed by them",
+   "Action performed",
+   "Task executed"
+  ],
+  "They do not have family.": [
+   "Lack of familial support",
+   "Lack of familial connections",
+   "Isolation from relatives"
+  ],
+  "They do not have my computer.": [
+   "Lack of access to computer",
+   "Lack of possession",
+   "Computer absence"
+  ],
+  "They do not have nurse.": [
+   "Lack of nursing staff",
+   "Lack of healthcare provider",
+   "Missing nurse"
+  ],
+  "They do not have success.": [
+   "Lack of achievement",
+   "Failure to achieve",
+   "Lack of accomplishment"
+  ],
+  "They do not like my family.": [
+   "Dislike towards the speaker's family",
+   "Expresses disapproval towards family",
+   "Family rejected"
+  ],
+  "They do not like my music.": [
+   "People dislike my music",
+   "Dislike expressed",
+   "Music reception negative"
+  ],
+  "They do not need computer.": [
+   "No computer required",
+   "Expresses unneediness for technology",
+   "Indicates lack of requirement"
+  ],
+  "They do not need help.": [
+   "No assistance required",
+   "Indicates self-sufficiency",
+   "Expresses independence requirement"
+  ],
+  "They do not need it.": [
+   "Expression of Unnecessity",
+   "Indication of Sufficiency"
+  ],
+  "They do not need music.": [
+   "No music required",
+   "Absence required",
+   "Music unnecessary"
+  ],
+  "They do not.": [
+   "Denial of action",
+   "Refusal to proceed"
+  ],
+  "They do.": [
+   "Affirmative response",
+   "Express affirmation"
+  ],
+  "They feel hungry.": [
+   "People experience hunger",
+   "Expressing hunger sensation",
+   "Communicating physical need"
+  ],
+  "They feel tired.": [
+   "Fatigue experienced by them",
+   "Expressing fatigue",
+   "Mentioning exhaustion levels"
+  ],
+  "They feel very comfortable.": [
+   "People experience high levels of comfort",
+   "Expressing sense of ease",
+   "Communication of relaxation"
+  ],
+  "They have help.": [
+   "Support is available",
+   "Assistance exists"
+  ],
+  "They have it good.": [
+   "Lucky situation described",
+   "Lifestyle described positively",
+   "Situation favorable expressed"
+  ],
+  "They have it right.": [
+   "Correct approach present",
+   "Correct approach"
+  ],
+  "They have no need.": [
+   "No necessity exists",
+   "Lack of necessity",
+   "Unneeded existence"
+  ],
+  "They have no success.": [
+   "No achievements reported",
+   "No achievement reported"
+  ],
+  "They have that.": [
+   "Possession confirmed succinctly",
+   "Possession indicated succinctly",
+   "Existence communicated briefly"
+  ],
+  "They help you.": [
+   "Support and assistance provided",
+   "Supportive actions provided"
+  ],
+  "They help.": [
+   "Support is provided",
+   "Assistance given readily"
+  ],
+  "They hope I am okay.": [
+   "Wish for well-being",
+   "Expression of care",
+   "Desire for safety"
+  ],
+  "They hope I have my glasses.": [
+   "Desire for clarity",
+   "Wish expressed gently"
+  ],
+  "They hope I have my nurse.": [
+   "Hope for nursing support",
+   "Expressing a wish",
+   "Nurse's availability desired"
+  ],
+  "They hope it is bad.": [
+   "Desire for negative outcome",
+   "Expression of negative anticipation",
+   "Desire for unfavorable outcome"
+  ],
+  "They hope it is music.": [
+   "Hope for musical expression",
+   "Expression of aspiration",
+   "Desire for auditory art"
+  ],
+  "They hope my family is here.": [
+   "Family presence wished"
+  ],
+  "They hope my family is okay.": [
+   "Wish for safety",
+   "Family well-being desired"
+  ],
+  "They hope my family is right here.": [
+   "Desire for familial presence",
+   "Expression of hopefulness"
+  ],
+  "They hope my nurse is good.": [
+   "Wish for skilled care",
+   "Expression of concern",
+   "Desire for competent assistance"
+  ],
+  "They hope they bring here.": [
+   "Hopeful expression bringing something",
+   "Desire to convey",
+   "Intent of bringing"
+  ],
+  "They hope you are closer.": [
+   "Wish for proximity",
+   "Desire for proximity",
+   "Expression of wish"
+  ],
+  "They hope you are good.": [
+   "Wishing well-being to others",
+   "Wish Well-being Expressed"
+  ],
+  "They hope you have faith.": [
+   "Expressing trust in beliefs",
+   "Encouraging confidence",
+   "Wishing for spiritual reliance"
+  ],
+  "They hope you have my faith.": [
+   "Expression of trust and confidence",
+   "Conveying belief confidence"
+  ],
+  "They like how I tell it.": [
+   "Effective storytelling approach appreciated",
+   "Expresses personal storytelling style",
+   "Describes favorable reception"
+  ],
+  "They like how you tell it.": [
+   "Effective storytelling appreciated",
+   "Effective communication appreciated",
+   "Positive feedback on storytelling"
+  ],
+  "They like it clean.": [
+   "Preference for cleanliness",
+   "Desire for cleanliness",
+   "Prefers tidy environment"
+  ],
+  "They like my computer like that.": [
+   "People approve of my computer setup",
+   "Expression of Approval",
+   "Positive Reception"
+  ],
+  "They like my glasses.": [
+   "People approve of my eyewear",
+   "Opinion on Appearance"
+  ],
+  "They like my nurse.": [
+   "People approve of my nursing skills",
+   "Express approval",
+   "Nurse receives positive feedback"
+  ],
+  "They need help.": [
+   "Assistance required",
+   "Support needed",
+   "Support is required"
+  ],
+  "They need it closer.": [
+   "Need proximity for it",
+   "Distance required reduction",
+   "Necessity of proximity"
+  ],
+  "They need it coming up.": [
+   "Need approaching situation"
+  ],
+  "They need it going.": [
+   "Need immediate action",
+   "Express necessity"
+  ],
+  "They need it outside.": [
+   "Need placed outdoors",
+   "Place required outside",
+   "External necessity"
+  ],
+  "They need it.": [
+   "Requirement exists",
+   "Express necessity",
+   "Highlight requirement"
+  ],
+  "They need my family right here.": [
+   "Family support required here",
+   "Family support required",
+   "Need for presence emphasized"
+  ],
+  "They need my hope.": [
+   "Expression of needed optimism",
+   "Transmit optimism essential",
+   "Express necessary positivity"
+  ],
+  "They need my music right here.": [
+   "Music required immediately",
+   "Immediate musical requirement"
+  ],
+  "They need my music.": [
+   "Need for musical content",
+   "Expression of necessity",
+   "Music's required presence"
+  ],
+  "They need my nurse right here.": [
+   "Nurse required immediately",
+   "Immediate assistance needed"
+  ],
+  "They need my nurse.": [
+   "Need nursing assistance",
+   "Express necessity",
+   "Request caregiving assistance"
+  ],
+  "They need not.": [
+   "Not required",
+   "Optional action"
+  ],
+  "They need success.": [
+   "Desire for achievement",
+   "Goal realization needed",
+   "Success required"
+  ],
+  "They need that.": [
+   "Need expressed succinctly",
+   "Express necessity",
+   "Highlight requirement"
+  ],
+  "They tell you I am comfortable.": [
+   "Speaker expresses comfort level",
+   "Expresses personal ease"
+  ],
+  "They tell you I feel comfortable.": [
+   "Speaker conveys feeling of comfort",
+   "Expresses personal comfort level",
+   "Communicates sense of ease"
+  ],
+  "They tell you my family is hungry.": [
+   "Family's hunger expressed",
+   "Family's hunger communicated",
+   "Expressing need for food"
+  ],
+  "They tell you my family is not comfortable.": [
+   "Family discomfort expressed",
+   "Family discomfort communicated",
+   "Expressing familial unease"
+  ],
+  "They tell you my family is not thirsty.": [
+   "Denial of thirst issue"
+  ],
+  "They tell you my nurse is not hungry.": [
+   "Nurse's hunger denied",
+   "Communicates nursing condition",
+   "Expresses hunger absence"
+  ],
+  "They what?": [
+   "Seeking clarification",
+   "Unfinished statement"
+  ],
+  "Very comfortable.": [
+   "High level of comfort",
+   "Experience of ease",
+   "Quality of relaxation"
+  ],
+  "Very good here.": [
+   "Positive assessment of current situation",
+   "Situation positive"
+  ],
+  "Very good music.": [
+   "Quality music praised",
+   "Expressing quality sound",
+   "Conveying musical appreciation"
+  ],
+  "Very hungry.": [
+   "Feeling extremely hungry",
+   "Expressing strong appetite",
+   "Describing intense hunger"
+  ],
+  "Very not good.": [
+   "Poor quality",
+   "Extremely poor",
+   "Negative evaluation"
+  ],
+  "What are they not?": [],
+  "What do I have?": [
+   "Inventory or contents check",
+   "Identify contained objects",
+   "Query current possessions"
+  ],
+  "What do I tell my nurse?": [
+   "Patient communication concern"
+  ],
+  "What do they bring?": [
+   "Inquiry about contents",
+   "Seeking items brought",
+   "Curiosity about cargo"
+  ],
+  "What do they do right?": [
+   "Identify successful actions",
+   "Identify correct actions"
+  ],
+  "What do they do?": [
+   "Inquiry about functions"
+  ],
+  "What do they feel?": [
+   "Feelings of others questioned",
+   "Emotions of others",
+   "Perceived emotional states"
+  ],
+  "What do they have?": [
+   "Contents identified",
+   "Inquiry about possessions",
+   "Seeking items owned"
+  ],
+  "What do they tell my family?": [
+   "Information for family members",
+   "Family communication details"
+  ],
+  "What do you feel like?": [
+   "Express emotional state",
+   "Inquire about feelings"
+  ],
+  "What do you help?": [
+   "Assist requested tasks or information",
+   "Seeking assistance information"
+  ],
+  "What do you like?": [
+   "Inquiry about preferences",
+   "Seeking preferences",
+   "Inquiry on tastes"
+  ],
+  "What do you tell my family?": [
+   "Communicate with family members",
+   "Seek information on communication",
+   "Relay message to relatives"
+  ],
+  "What do you tell my nurse?": [
+   "Request for communication guidance"
+  ],
+  "What good is it?": [
+   "Value of something questioned",
+   "Value of outcome questioned"
+  ],
+  "What good is that?": [
+   "Value of benefit questioned",
+   "Usefulness expressed doubtfully"
+  ],
+  "What is comfortable?": [
+   "Definition of comfort",
+   "Subjective personal ease",
+   "Exploration of relaxation standards"
+  ],
+  "What is hungry?": [
+   "Expressing need for food",
+   "inquiring about appetite state"
+  ],
+  "What is it like?": [],
+  "What is it not?": [
+   "Seeking opposite definition"
+  ],
+  "What is it, please?": [],
+  "What is it?": [],
+  "What is music?": [
+   "Definition of music",
+   "Exploration of musical essence",
+   "Inquiry into auditory art form"
+  ],
+  "What is not right?": [
+   "Issues in need of correction",
+   "Question about correctness"
+  ],
+  "What is okay?": [
+   "Permissible actions or behaviors",
+   "Clarifying boundaries",
+   "Seeking permission"
+  ],
+  "What is that like?": [
+   "Compare to familiar thing"
+  ],
+  "What is very bad?": [
+   "Identify severe negative aspect",
+   "Identify severe negative",
+   "Determine extreme poor quality"
+  ],
+  "What is where?": [
+   "Location questions",
+   "Query about location"
+  ],
+  "What, where?": [
+   "Query about location",
+   "Questioning location"
+  ],
+  "Where are they going here?": [
+   "Path not specified",
+   "Location inquiry"
+  ],
+  "Where are they?": [
+   "Location of subjects unknown",
+   "Location unknown",
+   "Seeking information"
+  ],
+  "Where are you, outside?": [
+   "Location inquiry outdoors",
+   "Seeking location information",
+   "Outside space inquiry"
+  ],
+  "Where are you, up?": [
+   "Location inquiry, informal tone",
+   "Seeking current location",
+   "Inquiring about elevation"
+  ],
+  "Where is help?": [
+   "Seeking assistance",
+   "Need support"
+  ],
+  "Where is hope?": [
+   "Search for optimism",
+   "Explore sense of possibility"
+  ],
+  "Where is my family going?": [
+   "Family destination unknown",
+   "Inquiry about movement"
+  ],
+  "Where is my hope?": [
+   "Seeking lost optimism"
+  ],
+  "Where is that help?": [
+   "Seeking assistance location",
+   "Need immediate support",
+   "Inquiring about aid whereabouts"
+  ],
+  "Where is up?": [
+   "Directional meaning inquiry",
+   "Directional inquiry",
+   "Location query"
+  ],
+  "Where they are not.": [
+   "Locations where absent",
+   "Absence location specified",
+   "Existence denied spatially"
+  ],
+  "Where you like it.": [],
+  "Where you need help.": [
+   "Seeking assistance required",
+   "Seeking assistance needed",
+   "Support requested situation"
+  ],
+  "Where you need it.": [
+   "When needed",
+   "In-place requirement",
+   "Needed location"
+  ],
+  "Yes, I am comfortable.": [
+   "Affirming personal comfort",
+   "Agreement with comfort",
+   "Affirmation of ease"
+  ],
+  "Yes, I am coming here.": [
+   "Affirmative response, attendance confirmation",
+   "Affirmative response",
+   "Confirmation of presence"
+  ],
+  "Yes, I am going here.": [
+   "Affirming attendance at location",
+   "Affirmative response",
+   "Confirmation of action"
+  ],
+  "Yes, I am good.": [
+   "Affirming well-being",
+   "Affirmative well-being",
+   "Confirming positive state"
+  ],
+  "Yes, I am tired.": [
+   "Affirmation of fatigue",
+   "Expressing fatigue",
+   "Affirmative statement on tiredness"
+  ],
+  "Yes, I am very hungry.": [
+   "Expressing hunger strongly",
+   "Expresses strong appetite"
+  ],
+  "Yes, I am very thirsty.": [
+   "Expressing thirst",
+   "Expresses thirst",
+   "Desires drink"
+  ],
+  "Yes, I am very tired.": [
+   "Expressing fatigue",
+   "Affirmative statement on tiredness",
+   "Conveying exhaustion"
+  ],
+  "Yes, I am.": [
+   "Affirmative response\u786e\u8ba4\u56de\u7b54",
+   "Confirming existence"
+  ],
+  "Yes, I do.": [
+   "Affirmative response\u786e\u8ba4\u56de\u7b54",
+   "Confirmatory Statement"
+  ],
+  "Yes, I feel good.": [
+   "Feeling positive affirmation",
+   "Affirmation of positive state"
+  ],
+  "Yes, I feel tired.": [
+   "Expressing fatigue",
+   "Acknowledging exhaustion",
+   "Conveying tiredness"
+  ],
+  "Yes, I feel very good.": [
+   "Feeling positive affirmation",
+   "Expressing positive well-being",
+   "Conveying contentment internally"
+  ],
+  "Yes, I feel very hungry.": [
+   "Feeling extremely hungry",
+   "Expresses physical hunger",
+   "Desires food intake"
+  ],
+  "Yes, I feel very tired.": [
+   "Expressing fatigue",
+   "Acknowledging exhaustion"
+  ],
+  "Yes, do it.": [
+   "Confirm and proceed",
+   "Confirm and act",
+   "Agree, proceed"
+  ],
+  "Yes, it is bad.": [
+   "Expresses negative assessment",
+   "Indicates undesirable situation"
+  ],
+  "Yes, it is coming.": [
+   "Confirmation of arrival",
+   "Affirmative confirmation arrival"
+  ],
+  "Yes, it is goodbye.": [
+   "Affirmative farewell statement",
+   "Confirming end of interaction"
+  ],
+  "Yes, it is that.": [
+   "Affirmative response\u786e\u8ba4",
+   "Affirmative Confirmation",
+   "Agreement With Statement"
+  ],
+  "Yes, like that.": [
+   "Affirmation with example"
+  ],
+  "Yes, my family is going here.": [
+   "Family travel plans confirmed",
+   "Affirmative family travel plan",
+   "Confirmation of familial destination"
+  ],
+  "Yes, my nurse is coming here.": [
+   "Nurse arriving soon",
+   "Affirmative Health Support Arriving",
+   "Affirmative Healthcare Support Arriving"
+  ],
+  "Yes, they are coming.": [
+   "Confirmation of arrival",
+   "Affirmative confirmation arrival",
+   "Agreement presence upcoming"
+  ],
+  "Yes, they do.": [
+   "Affirmative response\u786e\u8ba4\u56de\u7b54",
+   "Confirmation Given",
+   "Agreement Stated"
+  ],
+  "Yes, they have.": [
+   "Affirmative Confirmation Existence",
+   "Affirmative Confirmation Possession"
+  ],
+  "Yes, you are coming here.": [
+   "Confirmation of attendance",
+   "Affirmative inclusion invitation",
+   "Confirmation of presence"
+  ],
+  "Yes, you have it right.": [
+   "Confirmation of accuracy",
+   "Agreement confirmed",
+   "Correct understanding"
+  ],
+  "Yes, you need it.": [
+   "Affirmative need confirmed",
+   "Affirmative necessity",
+   "Confirmatory requirement"
+  ],
+  "Yes, you.": [
+   "Affirmative response inclusion",
+   "Affirmative inclusion",
+   "Confirmation of presence"
+  ],
+  "You are closer.": [
+   "Nearby, close distance",
+   "Proximity emphasized"
+  ],
+  "You are coming up.": [
+   "Approaching or arriving soon",
+   "Approach beginning",
+   "Movement towards meeting"
+  ],
+  "You are going outside.": [
+   "Person leaving enclosed space",
+   "Indicate outdoor action"
+  ],
+  "You are going.": [
+   "Notification of movement permission",
+   "Communicate future movement",
+   "Indicate upcoming departure"
+  ],
+  "You are not coming here.": [
+   "Prohibition of presence",
+   "Exclusion notice given",
+   "Prevention of presence"
+  ],
+  "You are not like that.": [
+   "Difference from expected behavior",
+   "Different from previous"
+  ],
+  "You are not thirsty.": [
+   "State lack of thirst",
+   "Express hydration status",
+   "Deny need for water"
+  ],
+  "You are not tired.": [
+   "Person is not fatigued",
+   "State lack fatigue",
+   "Express alertness"
+  ],
+  "You are not very thirsty.": [
+   "Not much desire for fluids",
+   "Lack of thirst indicated",
+   "Insufficient hydration suggested"
+  ],
+  "You are not.": [
+   "Exclusion assertion",
+   "Negation statement"
+  ],
+  "You are outside.": [
+   "Location beyond boundary",
+   "Location status indicated",
+   "External environment noted"
+  ],
+  "You are right here.": [
+   "Correct location confirmed",
+   "Location confirmed",
+   "Agreement on presence"
+  ],
+  "You are that bad.": [
+   "Severe criticism or condemnation",
+   "Negative evaluation",
+   "Severe criticism"
+  ],
+  "You are tired.": [
+   "Fatigue observed",
+   "Fatigue status indicated"
+  ],
+  "You are up here.": [
+   "Location and status update",
+   "Location indication",
+   "Positional statement"
+  ],
+  "You are very bad.": [
+   "Negative evaluation of behavior",
+   "Expressing negative judgment",
+   "Conveying poor evaluation"
+  ],
+  "You are very hungry.": [
+   "Expressing extreme hunger",
+   "Expressing hunger severity",
+   "Communicating strong appetite"
+  ],
+  "You are very tired.": [
+   "Fatigue level indicated",
+   "Expressing fatigue level",
+   "Communicating physical state"
+  ],
+  "You are you.": [
+   "Embrace individuality",
+   "Identity affirmation",
+   "Self-definition statement"
+  ],
+  "You are.": [
+   "Existence confirmed",
+   "Express existence",
+   "Convey identity confirmation"
+  ],
+  "You bring it closer.": [
+   "Move object nearer",
+   "Increase proximity item"
+  ],
+  "You bring it right up.": [
+   "Deliver immediately",
+   "Present promptly",
+   "Bring forward quickly"
+  ],
+  "You clean my computer.": [
+   "Digital hygiene instruction"
+  ],
+  "You clean my glasses.": [
+   "Request for cleaning",
+   "Glasses sanitation task"
+  ],
+  "You do help.": [
+   "Expression of assistance acknowledgment",
+   "Expressing support",
+   "Acknowledging assistance"
+  ],
+  "You do it.": [
+   "Perform the action",
+   "Action requested"
+  ],
+  "You do not like my computer.": [
+   "Dislike of speaker's computer",
+   "Statement of Disagreement",
+   "Expression of Dissatisfaction"
+  ],
+  "You do not like my nurse.": [
+   "Negative Feedback Given"
+  ],
+  "You do not like that.": [
+   "Dislike expressed",
+   "Expressing dislike",
+   "Negative sentiment sharing"
+  ],
+  "You do not need help.": [
+   "Independent action required",
+   "Unnecessary assistance denied"
+  ],
+  "You do not need it.": [
+   "Unnecessary possession",
+   "Redundant item required"
+  ],
+  "You do not need music.": [
+   "No music required",
+   "Needless music",
+   "Music unneeded"
+  ],
+  "You do not need that.": [
+   "Unnecessary possession advised against",
+   "Unnecessary possession",
+   "Redundant item acquisition"
+  ],
+  "You do okay.": [
+   "Affirming moderate capability",
+   "Encouraging slight ability",
+   "Providing gentle reassurance"
+  ],
+  "You do that.": [
+   "Perform the action",
+   "Request for action",
+   "Command for performance"
+  ],
+  "You feel bad.": [
+   "Emotional state described negatively",
+   "Expressing emotional state",
+   "Communicating internal feelings"
+  ],
+  "You feel good.": [
+   "Positive emotional state described",
+   "Expressing positive sensation"
+  ],
+  "You feel it.": [
+   "Emotion detected internally",
+   "Experience expressed"
+  ],
+  "You feel very bad.": [
+   "Negative emotional state described",
+   "Expressing negative emotion"
+  ],
+  "You have faith.": [
+   "Expression of belief confidence",
+   "Trust communicated"
+  ],
+  "You have family.": [
+   "Family relationship exists",
+   "Expressing relational bond",
+   "Communicating kinship existence"
+  ],
+  "You have glasses like that.": [
+   "Wearing similar glasses",
+   "Notices appearance",
+   "Comments on eyewear"
+  ],
+  "You have hope.": [
+   "Expression of optimism",
+   "Transmitting optimism",
+   "Encouraging positive outlook"
+  ],
+  "You have it good.": [
+   "Lucky situation described",
+   "Favorable conditions noted"
+  ],
+  "You have it here.": [
+   "Item present nearby"
+  ],
+  "You have music like that.": [
+   "Music described positively",
+   "Expresses musical preference",
+   "Comments on auditory enjoyment"
+  ],
+  "You have my help.": [
+   "Offering assistance",
+   "Support is available",
+   "Aid provided"
+  ],
+  "You have no computer.": [
+   "Lack of technological resource",
+   "Denial of digital access",
+   "Statement on equipment absence"
+  ],
+  "You have success like that.": [
+   "Achievement expression",
+   "Success communication"
+  ],
+  "You have.": [
+   "Possession confirmed",
+   "Possession indicated",
+   "Affirmative statement"
+  ],
+  "You here?": [
+   "Checking presence or availability",
+   "Checking presence",
+   "Seeking confirmation"
+  ],
+  "You hope I am closer.": [
+   "Desire for proximity",
+   "Expression of wish",
+   "Closeness sought"
+  ],
+  "You hope I am good.": [
+   "Wish for well-being expressed",
+   "Desire for well-being expressed"
+  ],
+  "You hope I am okay.": [
+   "Wish for well-being expressed",
+   "Wish for well-being",
+   "Expression of care"
+  ],
+  "You hope I am right here.": [
+   "Desire for presence confirmed",
+   "Desire for presence",
+   "Expression of wish"
+  ],
+  "You hope I have faith.": [
+   "Belief encouragement requested"
+  ],
+  "You hope I have my faith.": [
+   "Expressing trust in beliefs",
+   "Conveying reliance on faith"
+  ],
+  "You hope it is good.": [
+   "Desire for positive outcome",
+   "Desire for positivity",
+   "Expression of optimism"
+  ],
+  "You hope it is goodbye.": [
+   "Desire for finality",
+   "Wish for departure"
+  ],
+  "You hope my family is closer.": [
+   "Desire for familial proximity",
+   "Expression of wish for closeness",
+   "Hope for nearer family ties"
+  ],
+  "You hope my family is coming.": [
+   "Hope expressed for family visit",
+   "Wish Family Arrival",
+   "Desire Kin Presence"
+  ],
+  "You hope my family is going.": [],
+  "You hope my family is good.": [
+   "Wish for family well-being expressed",
+   "Express desire for updates"
+  ],
+  "You hope my family is here.": [
+   "Desire for family presence",
+   "Wish Family Presence",
+   "Desire Kin Nearby"
+  ],
+  "You hope my nurse is closer.": [
+   "Desire for nearby nurse",
+   "Desire for proximity",
+   "Nurse location concern"
+  ],
+  "You hope that.": [
+   "Desire for something to occur",
+   "Future desire expressed",
+   "Passive anticipation conveyed"
+  ],
+  "You hope they are good.": [
+   "Desire for well-being",
+   "Expression of goodwill"
+  ],
+  "You hope they are okay.": [
+   "Wish for well-being",
+   "Express care remotely"
+  ],
+  "You hope they have faith.": [
+   "Desire for belief",
+   "Encouragement through faith"
+  ],
+  "You hope you are here.": [
+   "Desire for presence",
+   "Wishful thinking location"
+  ],
+  "You hope you have faith.": [
+   "Seeking inner belief",
+   "Desire for trust",
+   "Aspiration in faith"
+  ],
+  "You hope you have my faith.": [
+   "Expression of trust reliance",
+   "Expression of Trust Desire",
+   "Faithful Support Wish"
+  ],
+  "You like going outside?": [
+   "Enjoy outdoor activities",
+   "Express personal preference"
+  ],
+  "You like it here?": [
+   "Do you enjoy being here?",
+   "Inquire about enjoyment",
+   "Seek confirmation of satisfaction"
+  ],
+  "You like it outside?": [
+   "Enjoy outdoor activities?",
+   "Seeking opinion on outdoor preference",
+   "Inquiring about external activity interest"
+  ],
+  "You like music?": [
+   "Inquiry about musical preferences",
+   "Inquire musical preference",
+   "Seek confirmation of interest"
+  ],
+  "You like my computer like that?": [
+   "Inquiry about liking the computer",
+   "Expression of Interest"
+  ],
+  "You like my glasses?": [
+   "Asking about preference for glasses",
+   "Asking about preference",
+   "Inquiring about appearance"
+  ],
+  "You need it closer.": [
+   "Distance required reduction",
+   "Necessity of proximity"
+  ],
+  "You need it here.": [
+   "Here now needed"
+  ],
+  "You need it right here.": [
+   "Immediate availability required",
+   "Urgency in location"
+  ],
+  "You need my faith.": [
+   "Request for trust and belief",
+   "Request for trust",
+   "Expression of dependency"
+  ],
+  "You need my glasses right here.": [
+   "Lend you my glasses immediately",
+   "Lend glasses for vision"
+  ],
+  "You need my music.": [
+   "Request for music sharing",
+   "Request for musical contribution",
+   "Expression of necessity"
+  ],
+  "You need not.": [
+   "No necessity",
+   "Needless obligation",
+   "Exemption from duty"
+  ],
+  "You need that.": [
+   "Requirement stated succinctly",
+   "Convey necessity",
+   "Express requirement"
+  ],
+  "You what?": [
+   "Question of action",
+   "Confusion about deed"
+  ]
+ },
+ "descriptions_rejected_by_filter": {
+  "Am I closer?": [],
+  "Am I coming up?": [
+   "Asking about inclusion or participation",
+   "Request for Confirmation",
+   "Inquiry About Direction"
+  ],
+  "Am I going?": [
+   "Checking permission"
+  ],
+  "Are my glasses bad?": [],
+  "Are my glasses very good?": [],
+  "Are they coming?": [
+   "Event attendees confirmation"
+  ],
+  "Are they hungry?": [],
+  "Are they right?": [
+   "Verification request"
+  ],
+  "Are you going?": [],
+  "Are you good?": [],
+  "Are you it?": [
+   "Game turn inquiry",
+   "Player status query"
+  ],
+  "Are you outside?": [],
+  "Bring here.": [
+   "Action of transportation"
+  ],
+  "Bring it up.": [],
+  "Bring my computer here, please.": [
+   "Command to move equipment"
+  ],
+  "Bring my family here, please.": [
+   "Share experience"
+  ],
+  "Bring my family here.": [
+   "Share experiences"
+  ],
+  "Bring my glasses.": [
+   "Pass me corrective lenses"
+  ],
+  "Bring up.": [
+   "Introduce the subject"
+  ],
+  "Clean here.": [
+   "Maintain hygiene"
+  ],
+  "Clean that up.": [],
+  "Clean up that.": [
+   "Sanitize and organize area",
+   "Sanitize the area"
+  ],
+  "Clean you up.": [],
+  "Closer here.": [
+   "Approach this point"
+  ],
+  "Coming here.": [],
+  "Coming outside is good.": [],
+  "Coming outside is very good.": [],
+  "Coming up is very good.": [],
+  "Coming up.": [
+   "Next event"
+  ],
+  "Computer is no good.": [],
+  "Do I have my music?": [],
+  "Do good.": [],
+  "Do i?": [],
+  "Do it good.": [],
+  "Do it.": [
+   "Perform the action"
+  ],
+  "Do no good.": [],
+  "Do not do it.": [],
+  "Do not.": [],
+  "Do right.": [],
+  "Do they have it?": [
+   "Availability inquiry",
+   "Check availability",
+   "Inquire presence"
+  ],
+  "Do they have my glasses?": [
+   "Check if glasses are available"
+  ],
+  "Do they help?": [
+   "Effectiveness in assistance",
+   "Seeking assistance evaluation"
+  ],
+  "Do they need help?": [],
+  "Do they not?": [
+   "Inversion Seeking Confirmation"
+  ],
+  "Do what please.": [],
+  "Do you feel good?": [
+   "Health status check"
+  ],
+  "Do you feel?": [],
+  "Do you have faith?": [],
+  "Do you have hope?": [
+   "Seeking optimism expression"
+  ],
+  "Do you have it coming?": [],
+  "Do you have it here?": [],
+  "Do you have my music?": [],
+  "Do you have success?": [
+   "Achieving positive outcomes",
+   "Request for confirmation"
+  ],
+  "Do you like glasses?": [],
+  "Do you like help?": [],
+  "Do you like that?": [],
+  "Do you need help?": [
+   "Offering assistance"
+  ],
+  "Do you need it?": [
+   "Need confirmation",
+   "Check for requirement"
+  ],
+  "Do you please?": [
+   "Desire to validate"
+  ],
+  "Do you what?": [],
+  "Do you?": [
+   "Verify capability",
+   "Seek confirmation"
+  ],
+  "Faith is right here.": [
+   "Trust exists nearby"
+  ],
+  "Family is not okay.": [
+   "Significant issue exists"
+  ],
+  "Feel it coming?": [],
+  "Feel it here.": [
+   "Experience this place"
+  ],
+  "Feel it?": [
+   "Experience it?"
+  ],
+  "Feel like success?": [],
+  "Feel you?": [],
+  "Going good.": [],
+  "Good faith.": [],
+  "Goodbye please.": [],
+  "Goodbye what?": [
+   "Finality inquiry"
+  ],
+  "Goodbye you.": [],
+  "Have faith.": [
+   "Believe confidently",
+   "Trust implicitly"
+  ],
+  "Have it.": [
+   "Convey acceptance",
+   "Express agreement briefly"
+  ],
+  "Have not.": [],
+  "Hello you.": [],
+  "Hello, do I need help?": [],
+  "Hello, is help coming?": [],
+  "Hello, please clean that up.": [],
+  "Help clean up.": [
+   "Request for sanitation",
+   "Action needed for tidiness"
+  ],
+  "Help clean.": [
+   "Call to hygiene"
+  ],
+  "Help it.": [],
+  "Help please.": [
+   "Seek assistance urgently",
+   "Need aid"
+  ],
+  "Help what?": [
+   "Seek assistance"
+  ],
+  "Here is my family.": [],
+  "Here is that.": [
+   "Providing previously mentioned item"
+  ],
+  "Here is what?": [
+   "What does that mean?",
+   "Seeking clarification",
+   "Unknown question"
+  ],
+  "Here it is please.": [
+   "Provide what was requested",
+   "Hand over object",
+   "Invitation for action"
+  ],
+  "Here you are.": [
+   "Providing requested item"
+  ],
+  "Hope is coming.": [],
+  "Hope is not.": [
+   "Endless possibility fades",
+   "Empty promise asserted"
+  ],
+  "Hope is that good.": [
+   "Goodness fosters hope"
+  ],
+  "Hope it is.": [],
+  "Hope they are.": [
+   "Wish for well-being",
+   "Wish well others"
+  ],
+  "Hope they do good.": [
+   "Positive outcome wished"
+  ],
+  "Hope they feel comfortable.": [],
+  "Hope they feel good.": [],
+  "Hope they feel not comfortable.": [],
+  "Hope they feel not hungry.": [
+   "Desire to alleviate hunger",
+   "Express care through sustenance"
+  ],
+  "Hope they feel okay.": [],
+  "Hope they feel right.": [
+   "Strive for positive sensation"
+  ],
+  "Hope they help you.": [
+   "Wish for assistance effectiveness",
+   "Desire beneficial outcome"
+  ],
+  "Hope they help.": [],
+  "Hope you are good.": [
+   "Wishing well-being"
+  ],
+  "Hope you are here.": [
+   "Expression of anticipation"
+  ],
+  "Hope you are not tired.": [
+   "Well-being inquiry",
+   "Fatigue check"
+  ],
+  "Hope you are okay.": [
+   "Conveys safety check"
+  ],
+  "Hope you do.": [
+   "Wish for success or well-being"
+  ],
+  "Hope you feel not thirsty.": [
+   "Wish you stay hydrated"
+  ],
+  "Hope you feel.": [
+   "Expression of optimism"
+  ],
+  "Hope you have success.": [],
+  "Hope you have.": [],
+  "Hope you like music.": [
+   "Express musical appreciation"
+  ],
+  "Hope you like that.": [
+   "Wish for approval"
+  ],
+  "How am I going outside?": [],
+  "How are they going outside?": [
+   "Inquiring about departure",
+   "Seeking status on outing"
+  ],
+  "How are you here?": [
+   "Seeking current status"
+  ],
+  "How are you?": [
+   "Seek status update"
+  ],
+  "How bad is it going?": [
+   "Situation assessment"
+  ],
+  "How clean am I?": [],
+  "How clean are my glasses?": [],
+  "How clean are they?": [],
+  "How clean are you?": [],
+  "How do I feel?": [],
+  "How do they help?": [
+   "Support method inquiry"
+  ],
+  "How do you do it right here?": [
+   "How to achieve success locally",
+   "Describing current action"
+  ],
+  "How do you do that here?": [],
+  "How do you do that please?": [
+   "Explain Method Please"
+  ],
+  "How do you do what?": [],
+  "How do you have that?": [],
+  "How do you tell it?": [
+   "Communicating information effectively",
+   "Expressing communication method",
+   "Describing information sharing technique"
+  ],
+  "How do you tell that?": [
+   "Identify the method of communication",
+   "Expressing uncertainty",
+   "Seeking clarification method"
+  ],
+  "How do you tell?": [
+   "Communicating uncertainty effectively",
+   "Expressing uncertainty",
+   "Seeking method clarification"
+  ],
+  "How good are you?": [],
+  "How hungry am I?": [],
+  "How hungry is my family?": [],
+  "How hungry is my nurse?": [
+   "Expressing need for food"
+  ],
+  "How is it bad?": [
+   "Assessing negative impact",
+   "Evaluating harmful consequence"
+  ],
+  "How is it going?": [
+   "Inquire about well-being"
+  ],
+  "How is it right?": [
+   "correctness query"
+  ],
+  "How is it?": [
+   "Checking well-being or status",
+   "inquiring about condition",
+   "seeking status update"
+  ],
+  "How is my music?": [],
+  "How is my nurse coming up?": [
+   "Nurse's performance evaluation"
+  ],
+  "How is that bad?": [],
+  "How is that right?": [
+   "Expression of disagreement"
+  ],
+  "How is that?": [
+   "Query about current status or situation",
+   "Seeking clarification",
+   "Expressing confusion"
+  ],
+  "How they do.": [
+   "Performance or conduct indicated",
+   "Status reported",
+   "Action indicated"
+  ],
+  "How thirsty is my family?": [],
+  "How tired are you?": [],
+  "How tired is my family?": [],
+  "How tired is my nurse?": [],
+  "How where?": [
+   "Checking on your well-being",
+   "Query about location"
+  ],
+  "I am coming up.": [],
+  "I am coming.": [
+   "Speaker will arrive soon",
+   "Approach proximity"
+  ],
+  "I am going here.": [
+   "Expressing movement"
+  ],
+  "I am hungry.": [],
+  "I am like that clean.": [],
+  "I am like you.": [],
+  "I am no good.": [],
+  "I am not good.": [],
+  "I am not it.": [],
+  "I am not right.": [],
+  "I am not very thirsty.": [],
+  "I am that bad.": [],
+  "I am that you.": [],
+  "I am very good.": [],
+  "I clean it up.": [
+   "Maintain cleanliness"
+  ],
+  "I clean it.": [],
+  "I clean my computer.": [],
+  "I clean my glasses.": [
+   "Maintain visual clarity",
+   "Remove smudges regularly"
+  ],
+  "I clean up.": [
+   "Task of cleaning completed",
+   "Household maintenance"
+  ],
+  "I do feel it.": [],
+  "I do help.": [],
+  "I do it like that.": [],
+  "I do need help.": [],
+  "I do need you.": [],
+  "I do not do that.": [
+   "Negative response"
+  ],
+  "I do not feel hungry.": [
+   "Feeling unhungry"
+  ],
+  "I do not have glasses.": [],
+  "I do not have my faith.": [],
+  "I do not have my glasses.": [],
+  "I do not hope it is goodbye.": [],
+  "I do not like my glasses here.": [],
+  "I do not like my glasses.": [
+   "Dislikes wearing glasses"
+  ],
+  "I do not need help.": [
+   "Expressing independence",
+   "Declining assistance"
+  ],
+  "I do not need it.": [],
+  "I feel bad here.": [],
+  "I feel good here.": [],
+  "I feel it.": [],
+  "I feel like it is.": [],
+  "I feel like that.": [],
+  "I feel okay.": [],
+  "I feel right.": [],
+  "I feel very good.": [
+   "Conveying contentment internally"
+  ],
+  "I feel very tired.": [
+   "Feeling extremely fatigued",
+   "Expressing fatigue"
+  ],
+  "I feel you.": [],
+  "I have faith.": [],
+  "I have glasses like that.": [],
+  "I have glasses.": [],
+  "I have hope.": [
+   "Hope exists"
+  ],
+  "I have it.": [
+   "Information conveyed"
+  ],
+  "I have no faith.": [],
+  "I have no help.": [
+   "Need independent assistance"
+  ],
+  "I have no hope.": [],
+  "I have no music.": [],
+  "I have no success.": [],
+  "I have that right.": [
+   "Asserting personal entitlement",
+   "Claiming lawful privilege"
+  ],
+  "I have that.": [
+   "Carrying specific item"
+  ],
+  "I have you clean.": [
+   "Request for cleaning service",
+   "Task assignment completed"
+  ],
+  "I have you here.": [],
+  "I help tired nurse.": [],
+  "I hope I am not here.": [],
+  "I hope I am thirsty.": [
+   "Intent to drink water"
+  ],
+  "I hope I do not need it.": [],
+  "I hope I do not need my computer.": [
+   "Desiring independence"
+  ],
+  "I hope I feel good.": [],
+  "I hope I have good computer.": [],
+  "I hope I have good family.": [],
+  "I hope I have good nurse.": [],
+  "I hope I have nurse.": [
+   "Seeking medical care"
+  ],
+  "I hope I have very good nurse.": [
+   "Desires Quality Healthcare Provider"
+  ],
+  "I hope it is bad.": [
+   "Expression of Negativity"
+  ],
+  "I hope it is going.": [],
+  "I hope it is good.": [],
+  "I hope it is here.": [],
+  "I hope it is success.": [],
+  "I hope it is.": [
+   "Desire acknowledged"
+  ],
+  "I hope my family is thirsty.": [
+   "Wish for family thirst satisfaction"
+  ],
+  "I hope my nurse is coming.": [],
+  "I hope they are closer.": [],
+  "I hope they are going.": [
+   "Conveying uncertainty"
+  ],
+  "I hope they are right.": [
+   "Desire for accuracy"
+  ],
+  "I hope they are thirsty.": [
+   "Desire for Thirst Expression"
+  ],
+  "I hope they do it.": [],
+  "I hope they do not need glasses.": [
+   "Wish for good eyesight"
+  ],
+  "I hope they do not need my family.": [],
+  "I hope they feel good.": [],
+  "I hope they need it.": [],
+  "I hope they need my computer.": [
+   "Need acknowledgment"
+  ],
+  "I hope they need my faith.": [
+   "Hope for required belief"
+  ],
+  "I hope they need my music.": [
+   "Desire for recognition",
+   "Musician's aspiration"
+  ],
+  "I hope you are closer.": [],
+  "I hope you are going.": [],
+  "I hope you are not here.": [
+   "Expression of doubt or concern"
+  ],
+  "I hope you do not need glasses.": [
+   "Wish for good vision",
+   "Avoidance of necessity",
+   "Eye health concern"
+  ],
+  "I hope you do not need my computer.": [
+   "Need Assessment"
+  ],
+  "I hope you do not need my faith.": [
+   "Expression of doubt"
+  ],
+  "I hope you do not need my family.": [],
+  "I hope you do okay.": [
+   "Desires positive outcome"
+  ],
+  "I hope you have faith.": [],
+  "I hope you have hope.": [
+   "Expressing optimism"
+  ],
+  "I hope you have it.": [
+   "Expression of goodwill"
+  ],
+  "I hope you have my faith.": [
+   "Conveying confidence support"
+  ],
+  "I hope you have my family.": [
+   "Express familial love"
+  ],
+  "I hope you have nurse.": [
+   "Hope for good health care",
+   "Express need for assistance"
+  ],
+  "I hope you have.": [
+   "Future positivity"
+  ],
+  "I hope you like it okay?": [],
+  "I hope you like it.": [],
+  "I hope you like my music.": [
+   "Expresses musical appreciation"
+  ],
+  "I hope you like that.": [],
+  "I like help.": [
+   "Expressing preference"
+  ],
+  "I like how comfortable my family is.": [],
+  "I like how comfortable my nurse is.": [
+   "Nurse's comfort level appreciated"
+  ],
+  "I like how comfortable you are.": [],
+  "I like how they tell it.": [],
+  "I like music.": [],
+  "I like my computer.": [],
+  "I like my glasses like that.": [],
+  "I like my music like that.": [],
+  "I like my music.": [
+   "Prefers musical style"
+  ],
+  "I like that.": [],
+  "I need faith, bring it.": [
+   "Desire trust presentation"
+  ],
+  "I need glasses.": [],
+  "I need help.": [],
+  "I need music.": [],
+  "I need my computer right here.": [],
+  "I need my glasses right here.": [
+   "Clarify current vision problem"
+  ],
+  "I need my hope.": [],
+  "I need my music right here.": [],
+  "I need my nurse.": [],
+  "I need very good faith.": [],
+  "I tell you I am hungry.": [],
+  "I tell you I am thirsty.": [],
+  "I tell you I feel comfortable.": [
+   "Expressing personal comfort"
+  ],
+  "I tell you I feel hungry.": [],
+  "I tell you my family is comfortable.": [],
+  "I tell you my family is not comfortable.": [],
+  "I tell you my family is not hungry.": [],
+  "I tell you my family is not thirsty.": [],
+  "I tell you my nurse is not comfortable.": [],
+  "I tell you my nurse is thirsty.": [],
+  "Is it comfortable?": [],
+  "Is it coming outside?": [
+   "Weather forecast request"
+  ],
+  "Is it going up?": [],
+  "Is it going?": [
+   "Status update request"
+  ],
+  "Is it not?": [
+   "Question Seeking Confirmation",
+   "Inquiry About Truth"
+  ],
+  "Is it right?": [
+   "Right or wrong question",
+   "Right or wrong",
+   "Question about morality"
+  ],
+  "Is it that bad?": [
+   "Express concern indirectly"
+  ],
+  "Is it that good?": [],
+  "Is it that?": [
+   "Question about confirmation",
+   "Seeking confirmation briefly"
+  ],
+  "Is it you?": [
+   "Seeking confirmation"
+  ],
+  "Is my family coming closer?": [],
+  "Is my family going outside?": [
+   "Family outing plan",
+   "Outside activity permission"
+  ],
+  "Is my family good?": [],
+  "Is my family okay?": [],
+  "Is my family very comfortable?": [],
+  "Is my music bad?": [],
+  "Is my nurse closer?": [],
+  "Is my nurse thirsty?": [],
+  "Is my nurse very comfortable?": [
+   "Nurse's fit assessment"
+  ],
+  "It is bad.": [
+   "Poor condition"
+  ],
+  "It is coming here.": [],
+  "It is coming right up.": [],
+  "It is going outside.": [],
+  "It is goodbye.": [],
+  "It is not goodbye.": [],
+  "It is not it.": [],
+  "It is that bad.": [
+   "Situation extremely poor"
+  ],
+  "It is that good.": [],
+  "It is what they have.": [
+   "Core existence stated"
+  ],
+  "It is what you have.": [],
+  "Like it please.": [
+   "Convey liking softly"
+  ],
+  "Music is good.": [],
+  "Music is here.": [],
+  "Music please.": [],
+  "My computer is not clean.": [
+   "Machine needs cleaning"
+  ],
+  "My computer is not good.": [
+   "Computer performance issues"
+  ],
+  "My faith is good.": [],
+  "My faith is right here.": [
+   "Spiritual certainty present"
+  ],
+  "My faith is very good.": [],
+  "My family is clean.": [
+   "Family maintains hygiene",
+   "Family hygiene emphasized"
+  ],
+  "My family is coming here.": [],
+  "My family is coming outside.": [],
+  "My family is going.": [
+   "Family movement announcement"
+  ],
+  "My family is hungry.": [],
+  "My family is my faith.": [
+   "Intimate Spiritual Connection"
+  ],
+  "My family is my hope.": [],
+  "My family is not going outside.": [
+   "Indoor activity choice"
+  ],
+  "My family is not hungry.": [
+   "Indicates full household"
+  ],
+  "My family is not okay.": [],
+  "My family is not tired.": [
+   "Family remains energetic",
+   "Family maintains alertness"
+  ],
+  "My family is not very hungry.": [],
+  "My family is right outside.": [],
+  "My family is very hungry.": [],
+  "My glasses are bad.": [],
+  "My glasses are not clean.": [],
+  "My glasses are right here.": [
+   "Wears corrective lenses"
+  ],
+  "My hope is good.": [],
+  "My hope is my success.": [],
+  "My music is here.": [],
+  "My music is my hope.": [],
+  "My music is not okay.": [
+   "Conveying song quality issues"
+  ],
+  "My music is okay.": [],
+  "My nurse is coming here.": [
+   "Nurse arriving soon",
+   "Person Arriving Care"
+  ],
+  "My nurse is coming outside.": [],
+  "My nurse is going outside.": [],
+  "My nurse is going.": [],
+  "My nurse is like that.": [
+   "Expresses personal relationship"
+  ],
+  "My nurse is not good.": [],
+  "My nurse is not like that.": [
+   "Nurse behaves differently",
+   "Different nurse characteristics"
+  ],
+  "My nurse is not outside.": [
+   "Nurse inside unexpectedly"
+  ],
+  "My nurse is not right.": [
+   "Medical assistance sought"
+  ],
+  "My nurse is not very tired.": [
+   "Nurse remains energetic",
+   "Healthcare provider's fatigue level"
+  ],
+  "My nurse is that bad.": [],
+  "My nurse is thirsty.": [
+   "Nurse needs hydration"
+  ],
+  "My nurse is very good.": [
+   "Nurturing care quality"
+  ],
+  "My nurse is very tired.": [],
+  "My success is closer.": [],
+  "Need help here?": [
+   "Request support"
+  ],
+  "No help please.": [
+   "Request for no assistance"
+  ],
+  "No music here.": [],
+  "No, I am not hungry.": [],
+  "No, I do not feel comfortable.": [
+   "Refusal of comfort"
+  ],
+  "No, I do not feel very comfortable.": [
+   "Avoiding agreement"
+  ],
+  "No, it is not goodbye.": [],
+  "No, my family is not going outside.": [],
+  "No, my nurse is not coming here.": [
+   "Nurse will not visit"
+  ],
+  "No, they are not going up.": [],
+  "No, they are not going.": [],
+  "Not bad, right?": [],
+  "Not good.": [
+   "Poor quality"
+  ],
+  "Not like that.": [],
+  "Not like you.": [],
+  "Not music.": [
+   "Refusal of sound"
+  ],
+  "Not right.": [],
+  "Not tired.": [],
+  "Not very bad.": [],
+  "Nurse is here.": [],
+  "Nurse is not okay.": [
+   "Nurse needs assistance"
+  ],
+  "Okay, how is it?": [],
+  "Okay, please.": [
+   "Request for compliance",
+   "Request for Confirmation",
+   "Expression of Agreement"
+  ],
+  "Okay, yes.": [
+   "Acknowledgment given"
+  ],
+  "Outside help.": [],
+  "Please bring.": [],
+  "Please clean my glasses.": [
+   "Sanitize optical device"
+  ],
+  "Please do it right.": [],
+  "Please do not feel bad.": [],
+  "Please do.": [
+   "Immediate instruction given"
+  ],
+  "Please have faith.": [],
+  "Please no, not like that.": [
+   "Refuse improper method",
+   "Prevent incorrect action"
+  ],
+  "Please tell my family I am comfortable.": [],
+  "Please tell my family I need it.": [],
+  "Please tell my family I need my computer.": [],
+  "Please tell my nurse I am going up.": [],
+  "Please tell my nurse I am okay.": [
+   "Patient status update needed"
+  ],
+  "Please tell my nurse I am tired.": [],
+  "Please tell my nurse goodbye.": [],
+  "Please tell my nurse.": [
+   "Convey message to healthcare provider"
+  ],
+  "Please, I need it.": [
+   "Request immediate assistance"
+  ],
+  "Please, do not bring.": [],
+  "Please, is it closer?": [],
+  "Right outside.": [
+   "Location proximity"
+  ],
+  "Tell my family I am comfortable.": [],
+  "Tell my family I am not comfortable.": [
+   "Express personal unease publicly"
+  ],
+  "Tell my family I do not feel thirsty.": [
+   "Express thirst condition to family"
+  ],
+  "Tell my family I feel comfortable.": [],
+  "Tell my family hello.": [],
+  "Tell my family they are hungry.": [],
+  "Tell my family they are not comfortable.": [],
+  "Tell my family they are thirsty.": [],
+  "Tell my family they do not feel hungry.": [],
+  "Tell my family you do not feel thirsty.": [],
+  "Tell my nurse I am not hungry.": [
+   "Communicate hunger level",
+   "Request nursing attention"
+  ],
+  "Tell my nurse I do not feel comfortable.": [],
+  "Tell my nurse I do not feel hungry.": [
+   "Express dietary preference"
+  ],
+  "Tell my nurse I do not feel thirsty.": [],
+  "Tell my nurse goodbye.": [],
+  "Tell my nurse you are comfortable.": [],
+  "Tell my nurse you are not comfortable.": [],
+  "Tell my nurse you feel thirsty.": [],
+  "That is closer.": [
+   "Location nearer than before"
+  ],
+  "That is good.": [
+   "Positive assessment"
+  ],
+  "That is here.": [],
+  "That is like music.": [],
+  "That is like success.": [],
+  "That is not bad.": [
+   "Indicates mild surprise"
+  ],
+  "That is not comfortable.": [
+   "Communication of Unsuitability"
+  ],
+  "That is not it.": [],
+  "That is not okay.": [],
+  "That is okay.": [],
+  "That is very comfortable.": [],
+  "That it is not.": [
+   "Denial of existence"
+  ],
+  "That you need.": [],
+  "That you.": [],
+  "They are bad.": [],
+  "They are coming tired.": [],
+  "They are not clean.": [
+   "Express unclean condition"
+  ],
+  "They are not going outside.": [],
+  "They are not good.": [],
+  "They are not like that.": [
+   "Distinct behaviors"
+  ],
+  "They are not thirsty.": [],
+  "They are very bad.": [
+   "Indicating poor condition"
+  ],
+  "They are you.": [],
+  "They do have it.": [],
+  "They do here.": [
+   "Local Practice"
+  ],
+  "They do it like that.": [],
+  "They do it.": [],
+  "They do not have family.": [],
+  "They do not have my computer.": [],
+  "They do not have nurse.": [],
+  "They do not have success.": [],
+  "They do not like my family.": [],
+  "They do not like my music.": [],
+  "They do not need computer.": [],
+  "They do not need help.": [],
+  "They do not need it.": [
+   "Unnecessary item required"
+  ],
+  "They do not need music.": [],
+  "They do not.": [
+   "Negative affirmation"
+  ],
+  "They do.": [
+   "Convey agreement"
+  ],
+  "They feel hungry.": [],
+  "They feel tired.": [],
+  "They feel very comfortable.": [],
+  "They have help.": [
+   "aid provided"
+  ],
+  "They have it good.": [],
+  "They have it right.": [
+   "Successful implementation"
+  ],
+  "They have no need.": [],
+  "They have no success.": [
+   "Failure achieved"
+  ],
+  "They have that.": [],
+  "They help you.": [
+   "Assistance offered easily"
+  ],
+  "They help.": [
+   "Support provided"
+  ],
+  "They hope I am okay.": [],
+  "They hope I have my glasses.": [
+   "Assurance through vision"
+  ],
+  "They hope I have my nurse.": [],
+  "They hope it is bad.": [],
+  "They hope it is music.": [],
+  "They hope my family is here.": [
+   "Family present hoped for",
+   "Expression of desire"
+  ],
+  "They hope my family is okay.": [
+   "Wish for family's safety"
+  ],
+  "They hope my family is right here.": [
+   "Seeking familiar surroundings"
+  ],
+  "They hope my nurse is good.": [],
+  "They hope they bring here.": [],
+  "They hope you are closer.": [],
+  "They hope you are good.": [
+   "Hopeful Greeting Conveyed"
+  ],
+  "They hope you have faith.": [],
+  "They hope you have my faith.": [
+   "Expressing trust desire"
+  ],
+  "They like how I tell it.": [],
+  "They like how you tell it.": [],
+  "They like it clean.": [],
+  "They like my computer like that.": [],
+  "They like my glasses.": [
+   "Expression of Approval"
+  ],
+  "They like my nurse.": [],
+  "They need help.": [],
+  "They need it closer.": [],
+  "They need it coming up.": [
+   "Desired future event",
+   "Immediate requirement notice"
+  ],
+  "They need it going.": [
+   "Request immediate action"
+  ],
+  "They need it outside.": [],
+  "They need it.": [],
+  "They need my family right here.": [],
+  "They need my hope.": [],
+  "They need my music right here.": [
+   "Desire for presence"
+  ],
+  "They need my music.": [],
+  "They need my nurse right here.": [
+   "Emergency medical care required"
+  ],
+  "They need my nurse.": [],
+  "They need not.": [
+   "Freedom to choose"
+  ],
+  "They need success.": [],
+  "They need that.": [],
+  "They tell you I am comfortable.": [
+   "Indicates confidence level"
+  ],
+  "They tell you I feel comfortable.": [],
+  "They tell you my family is hungry.": [],
+  "They tell you my family is not comfortable.": [],
+  "They tell you my family is not thirsty.": [
+   "Family not needing water",
+   "Informal statement on hydration"
+  ],
+  "They tell you my nurse is not hungry.": [],
+  "They what?": [
+   "Question about action"
+  ],
+  "Very comfortable.": [],
+  "Very good here.": [
+   "Quality appreciated here"
+  ],
+  "Very good music.": [],
+  "Very hungry.": [],
+  "Very not good.": [],
+  "What are they not?": [
+   "Identify missing elements",
+   "Identify omissions",
+   "Determine exclusions"
+  ],
+  "What do I have?": [],
+  "What do I tell my nurse?": [
+   "Request for advice on communication",
+   "Nurse reporting dilemma"
+  ],
+  "What do they bring?": [],
+  "What do they do right?": [
+   "Assess proper methods"
+  ],
+  "What do they do?": [
+   "Function or role inquiry",
+   "Seeking occupational details"
+  ],
+  "What do they feel?": [],
+  "What do they have?": [],
+  "What do they tell my family?": [
+   "Inquiry about messages"
+  ],
+  "What do you feel like?": [
+   "Expressing desire for opinion or mood"
+  ],
+  "What do you help?": [
+   "Inquiring about support services"
+  ],
+  "What do you like?": [],
+  "What do you tell my family?": [],
+  "What do you tell my nurse?": [
+   "Request for communication instructions",
+   "Inquiry about nursing information"
+  ],
+  "What good is it?": [
+   "Purposefulness expressed doubtfully"
+  ],
+  "What good is that?": [
+   "Value of that questioned"
+  ],
+  "What is comfortable?": [],
+  "What is hungry?": [
+   "Definition of hunger"
+  ],
+  "What is it like?": [
+   "Experience description sought",
+   "Inquire about experience",
+   "Seek description of condition"
+  ],
+  "What is it not?": [
+   "Negation definition query",
+   "Inquiry about negation"
+  ],
+  "What is it, please?": [
+   "Request for clarification",
+   "Seek clarification politely",
+   "Inquire about object"
+  ],
+  "What is it?": [
+   "Query about identity",
+   "Seeking clarification",
+   "Inquiring about identity"
+  ],
+  "What is music?": [],
+  "What is not right?": [
+   "Inquiry into righteousness"
+  ],
+  "What is okay?": [],
+  "What is that like?": [
+   "Seek comparison",
+   "Describe similarity"
+  ],
+  "What is very bad?": [],
+  "What is where?": [
+   "Seeking information on positioning"
+  ],
+  "What, where?": [
+   "Seeking clarification"
+  ],
+  "Where are they going here?": [
+   "Destination unknown"
+  ],
+  "Where are they?": [],
+  "Where are you, outside?": [],
+  "Where are you, up?": [],
+  "Where is help?": [
+   "Seeking assistance location"
+  ],
+  "Where is hope?": [
+   "Question about aspiration location"
+  ],
+  "Where is my family going?": [
+   "Seeking travel plans"
+  ],
+  "Where is my hope?": [
+   "Seeking inner strength",
+   "Expression of despair"
+  ],
+  "Where is that help?": [],
+  "Where is up?": [],
+  "Where they are not.": [],
+  "Where you like it.": [
+   "Location preference stated",
+   "Seeking confirmation",
+   "Desired location specified"
+  ],
+  "Where you need help.": [],
+  "Where you need it.": [],
+  "Yes, I am comfortable.": [],
+  "Yes, I am coming here.": [],
+  "Yes, I am going here.": [],
+  "Yes, I am good.": [],
+  "Yes, I am tired.": [],
+  "Yes, I am very hungry.": [
+   "Communicates hunger level"
+  ],
+  "Yes, I am very thirsty.": [],
+  "Yes, I am very tired.": [],
+  "Yes, I am.": [
+   "Simple agreement"
+  ],
+  "Yes, I do.": [
+   "Agreement Confirmed"
+  ],
+  "Yes, I feel good.": [
+   "Expressing well-being"
+  ],
+  "Yes, I feel tired.": [],
+  "Yes, I feel very good.": [],
+  "Yes, I feel very hungry.": [],
+  "Yes, I feel very tired.": [
+   "Conveying tiredness"
+  ],
+  "Yes, do it.": [],
+  "Yes, it is bad.": [
+   "Acknowledges negative situation"
+  ],
+  "Yes, it is coming.": [
+   "Affirmative confirmationarrival"
+  ],
+  "Yes, it is goodbye.": [
+   "Expressing finality positively"
+  ],
+  "Yes, it is that.": [],
+  "Yes, like that.": [
+   "Affirmation with demonstration",
+   "Confirmation by demonstration"
+  ],
+  "Yes, my family is going here.": [],
+  "Yes, my nurse is coming here.": [],
+  "Yes, they are coming.": [],
+  "Yes, they do.": [],
+  "Yes, they have.": [
+   "Affirmative response confirmation"
+  ],
+  "Yes, you are coming here.": [],
+  "Yes, you have it right.": [],
+  "Yes, you need it.": [],
+  "Yes, you.": [],
+  "You are closer.": [
+   "Near distance indicated"
+  ],
+  "You are coming up.": [],
+  "You are going outside.": [
+   "Communicate external destination"
+  ],
+  "You are going.": [],
+  "You are not coming here.": [],
+  "You are not like that.": [
+   "Distinct behavioral expectation"
+  ],
+  "You are not thirsty.": [],
+  "You are not tired.": [],
+  "You are not very thirsty.": [],
+  "You are not.": [
+   "Not included"
+  ],
+  "You are outside.": [],
+  "You are right here.": [],
+  "You are that bad.": [],
+  "You are tired.": [
+   "Rest needed signposted"
+  ],
+  "You are up here.": [],
+  "You are very bad.": [],
+  "You are very hungry.": [],
+  "You are very tired.": [],
+  "You are you.": [],
+  "You are.": [],
+  "You bring it closer.": [
+   "Draw closer item"
+  ],
+  "You bring it right up.": [],
+  "You clean my computer.": [
+   "Request for cleaning",
+   "Maintenance task assignment"
+  ],
+  "You clean my glasses.": [
+   "Personal item maintenance"
+  ],
+  "You do help.": [],
+  "You do it.": [
+   "Command given"
+  ],
+  "You do not like my computer.": [],
+  "You do not like my nurse.": [
+   "Disagreement with chosen nurse",
+   "Expressing Disagreement"
+  ],
+  "You do not like that.": [],
+  "You do not need help.": [
+   "No assistance required"
+  ],
+  "You do not need it.": [
+   "Unnecessary item advised against"
+  ],
+  "You do not need music.": [],
+  "You do not need that.": [],
+  "You do okay.": [],
+  "You do that.": [],
+  "You feel bad.": [],
+  "You feel good.": [
+   "Conveying well-being state"
+  ],
+  "You feel it.": [
+   "Perception conveyed"
+  ],
+  "You feel very bad.": [
+   "Communicating poor feelings"
+  ],
+  "You have faith.": [
+   "Belief expressed"
+  ],
+  "You have family.": [],
+  "You have glasses like that.": [],
+  "You have hope.": [],
+  "You have it good.": [
+   "Positive circumstances mentioned"
+  ],
+  "You have it here.": [
+   "Location confirmed",
+   "Location specified"
+  ],
+  "You have music like that.": [],
+  "You have my help.": [],
+  "You have no computer.": [],
+  "You have success like that.": [
+   "Achieve similar success"
+  ],
+  "You have.": [],
+  "You here?": [],
+  "You hope I am closer.": [],
+  "You hope I am good.": [
+   "Positive outcome wished for"
+  ],
+  "You hope I am okay.": [],
+  "You hope I am right here.": [],
+  "You hope I have faith.": [
+   "Expression of trust desired",
+   "Expressing trust desire"
+  ],
+  "You hope I have my faith.": [
+   "Expression of trust and belief"
+  ],
+  "You hope it is good.": [],
+  "You hope it is goodbye.": [
+   "Ending relationship"
+  ],
+  "You hope my family is closer.": [],
+  "You hope my family is coming.": [],
+  "You hope my family is going.": [
+   "Wish for family presence",
+   "Desire family inclusion",
+   "Expect family arrival"
+  ],
+  "You hope my family is good.": [
+   "Inquire about familial well-being"
+  ],
+  "You hope my family is here.": [],
+  "You hope my nurse is closer.": [],
+  "You hope that.": [],
+  "You hope they are good.": [
+   "Desire for positive qualities"
+  ],
+  "You hope they are okay.": [
+   "Desire safety assurance"
+  ],
+  "You hope they have faith.": [
+   "Expression of trust"
+  ],
+  "You hope you are here.": [
+   "Expectation of arrival"
+  ],
+  "You hope you have faith.": [],
+  "You hope you have my faith.": [],
+  "You like going outside?": [
+   "Inquire about outdoor activities"
+  ],
+  "You like it here?": [],
+  "You like it outside?": [],
+  "You like music?": [],
+  "You like my computer like that?": [
+   "Seeking Confirmation"
+  ],
+  "You like my glasses?": [],
+  "You need it closer.": [
+   "Need item nearby"
+  ],
+  "You need it here.": [
+   "Require presence",
+   "Immediate necessity"
+  ],
+  "You need it right here.": [
+   "Right here placement needed"
+  ],
+  "You need my faith.": [],
+  "You need my glasses right here.": [
+   "Provide corrective lenses now"
+  ],
+  "You need my music.": [],
+  "You need not.": [],
+  "You need that.": [],
+  "You what?": [
+   "Question about action or state"
+  ]
+ },
+ "filter": {
+  "filter_accuracy_before": 0.9331,
+  "recheck_accuracy_kept": 0.9663,
+  "recheck_accuracy_by_split": {
+   "train": 0.9662,
+   "val": 0.9668
+  },
+  "descriptions_generated": 2064,
+  "descriptions_kept": 1689,
+  "sentences_without_kept_description": [
+   "Am I coming up?",
+   "Do they have it?",
+   "Here is what?",
+   "Here it is please.",
+   "How do you tell it?",
+   "How do you tell that?",
+   "How do you tell?",
+   "How is it?",
+   "How is that?",
+   "How they do.",
+   "I hope you do not need glasses.",
+   "Is it right?",
+   "Okay, please.",
+   "What are they not?",
+   "What is it like?",
+   "What is it, please?",
+   "What is it?",
+   "Where you like it.",
+   "You hope my family is going."
+  ],
+  "minutes": 2.51
+ }
+}

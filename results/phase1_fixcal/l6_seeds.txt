@@ -1,0 +1,21 @@
+nocot          L6_s20261124: 36  p=0.0094
+nocot          L6_s20261125: 33  p=0.045
+nocot          L6_s20261126: 26  p=0.45
+nocot          L6_s20261127: 29  p=0.21
+nocot          L6_s20261128: 19  p=0.94
+nocot          pooled over 5 seeds: 28.6 [24, 33]
+
+e2e_cot        L6_s20261124: 55  p=1.5e-10
+e2e_cot        L6_s20261125: 34  p=0.028
+e2e_cot        L6_s20261126: 66  p=7.2e-18
+e2e_cot        L6_s20261127: 59  p=5.9e-13
+e2e_cot        L6_s20261128: 27  p=0.36
+e2e_cot        pooled over 5 seeds: 48.2 [43, 54]
+
+swapperm_nocot L6_s20261124: 24  p=0.63
+swapperm_nocot L6_s20261125: 22  p=0.79
+swapperm_nocot L6_s20261126: 24  p=0.63
+swapperm_nocot L6_s20261127: 23  p=0.71
+swapperm_nocot L6_s20261128: 26  p=0.45
+swapperm_nocot pooled over 5 seeds: 23.8 [19, 28]
+

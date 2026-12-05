@@ -1,0 +1,74 @@
+{
+  "created": "2026-12-03T13:21:50",
+  "qwen": {
+    "repo": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "path": "$HF_HOME/hub/models--Qwen--Qwen2.5-7B-Instruct/snapshots/a09a35458c702b33eeacc393d103063234e8bc28",
+    "minutes": 2.2
+  },
+  "data": {
+    "sentenceData/t12.2023.11.28_attempted_50words.mat": {
+      "sha256": "5293bdfd362d2a0be40fd3be55f7a7974bccf1f8d32ef50938f66c53452052e5",
+      "bytes": 47377469,
+      "lfs_sha256_match": true
+    },
+    "sentenceData/t12.2023.11.28_imagined_50words.mat": {
+      "sha256": "59dcf9c82261b51d5dbd41aa33eaee86a5a2b1e510bd0d8f0112a6db0c1ffdae",
+      "bytes": 69016628,
+      "lfs_sha256_match": true
+    },
+    "sentenceData/t12.2023.11.28_imagined_50words_eval.mat": {
+      "sha256": "1801e81cc8e6db0518707366ca913d64c7312bc6d22b4eb27300aa55f4aa3ee3",
+      "bytes": 53789261,
+      "lfs_sha256_match": true
+    },
+    "chittychittybangbang/t12.2024.12.06_chittychittybangbang_50words.mat": {
+      "sha256": "0ea5e8316dd1eaf41ce9355809d9e8e4ead1d5760c2c9f54219bcb50b3b4524b",
+      "bytes": 399993862,
+      "lfs_sha256_match": true
+    },
+    "chittychittybangbang/t12.2024.12.17_chittychittybangbang_50words.mat": {
+      "sha256": "085184cf262ae8783b12b06508d1ff2524f443a733e5b6d2985c5b5d7cc79fad",
+      "bytes": 278801277,
+      "lfs_sha256_match": true
+    },
+    "chittychittybangbang/t12.2024.12.19_chittychittybangbang_50words.mat": {
+      "sha256": "2a2a6e8668e2a00fc7f8fb0bec8f3ac524fd6a103f332ba83c0a3f4dfbf0a08a",
+      "bytes": 271211857,
+      "lfs_sha256_match": true
+    },
+    "chittychittybangbang/t12.2024.12.19_chittychittybangbang_50words_eval.mat": {
+      "sha256": "54daec0cefc78698674af9e1b30695dd9a8b7ff84df71bda81f340f98dae028f",
+      "bytes": 162880626,
+      "lfs_sha256_match": true
+    },
+    "DRYAD_README.md": {
+      "sha256": "eb9cdf06a6f6a04d5b933fe822a778c083327c88c2e87dedf0b62b27701d1a56",
+      "bytes": 7036,
+      "lfs_sha256_match": false
+    }
+  },
+  "weights": {
+    "is5_ckpt_Qwen25_7B_T12.pt": {
+      "sha256": "56752f5a5e960d439a788bb563265f61276894653c4782449efdec82cf9a016d",
+      "bytes": 196847921
+    },
+    "is5_ckpt_Qwen25_7B_T12_bf16.pt": {
+      "sha256": "77b54e9b4d0a0df964226a89929bed40858cee5db1bb8052fe33ed8d33919aff",
+      "bytes": 98461418
+    },
+    "README.md": {
+      "sha256": "62a08485f977d99fbc444352773b7e0ec15e549fff1b4df1f3fcdfed91f740b5",
+      "bytes": 1309
+    }
+  },
+  "data_source": {
+    "repo": "raei/Kunz-2025-InnerSpeechMotorCortexImplicationsSpeechNeuroprostheses",
+    "revision": "3f4006d62f8781c59c50b9cda0d6474ec39161e1",
+    "note": "HF mirror; Dryad API requires a bearer token"
+  },
+  "weights_source": {
+    "repo": "Pioborgelt/thought-transfer",
+    "revision": "c723bc0ce4b7439b75f3bed0a1d96f058c37a84d"
+  }
+}

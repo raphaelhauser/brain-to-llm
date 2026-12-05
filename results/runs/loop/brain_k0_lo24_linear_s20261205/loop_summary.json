@@ -1,0 +1,21 @@
+{
+  "args": {
+    "checkpoint": "$WEIGHTS_DIR/is5_ckpt_Qwen25_7B_T12.pt",
+    "data_dir": "$DATA_DIR",
+    "upstream": "$UPSTREAM",
+    "out_dir": "$RUNS_DIR/loop/brain_k0_lo24_linear_s20261205",
+    "source": "brain",
+    "l_out": 24,
+    "bridge": "linear",
+    "k": 0,
+    "epochs": 20,
+    "lr": 0.0003,
+    "bs": 16,
+    "seed": 20261205
+  },
+  "best_val_ce": 1.589298963546753,
+  "minutes": 4.16,
+  "files": [
+    "prefs_test.pt"
+  ]
+}

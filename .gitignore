@@ -1,0 +1,30 @@
+# model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+weights/
+
+# raw recordings (download from Dryad or the pinned mirror, see README)
+*.mat
+data/
+
+# upstream checkout (clone it next to this repository, see README)
+thought-transfer/
+
+# new outputs of a full GPU reproduction
+runs_new/
+
+# cluster and job logs
+*.out
+*.err
+logs/
+
+# Python and editor files
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store

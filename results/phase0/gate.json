@@ -1,0 +1,54 @@
+{
+  "criteria": {
+    "release_reproduces": {
+      "released_vs_reproduced": {
+        "cot_exact": [
+          20,
+          20
+        ],
+        "cot_qa4": [
+          60,
+          63
+        ],
+        "nocot_qa4": [
+          25,
+          26
+        ],
+        "swapped_qa4": [
+          13,
+          15
+        ]
+      },
+      "ok": true
+    },
+    "L18_s20261124": {
+      "evalext_ok": true,
+      "rep_diag_ok": true,
+      "qa4": {
+        "e2e_cot": 64,
+        "nocot": 26,
+        "swap50_e2e_cot": 13,
+        "swap50_nocot": 18,
+        "swap7_e2e_cot": 29,
+        "swap7_nocot": 22,
+        "swapperm_e2e_cot": 20,
+        "swapperm_nocot": 26
+      }
+    },
+    "L6_s20261124": {
+      "evalext_ok": true,
+      "rep_diag_ok": true,
+      "qa4": {
+        "e2e_cot": 31,
+        "nocot": 25,
+        "swap50_e2e_cot": 22,
+        "swap50_nocot": 21,
+        "swap7_e2e_cot": 24,
+        "swap7_nocot": 24,
+        "swapperm_e2e_cot": 29,
+        "swapperm_nocot": 26
+      }
+    }
+  },
+  "pass": true
+}

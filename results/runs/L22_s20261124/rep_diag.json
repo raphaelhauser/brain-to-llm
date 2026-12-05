@@ -1,0 +1,19 @@
+{
+  "checkpoint": "$RUNS_DIR/L22_s20261124/is5_ckpt_Qwen25_7B_T12.pt",
+  "inject_layer": 22,
+  "n_trials": 100,
+  "n_sentences": 98,
+  "cka_pooled": 0.3767,
+  "cka_null_mean": 0.1204,
+  "cka_null_q95": 0.1421,
+  "cka_perm_p": 0.001,
+  "cos_centered_match": 0.0511,
+  "cos_centered_mismatch_shift7": 0.0032,
+  "retrieval_top1": 0.09,
+  "retrieval_top5": 0.26,
+  "retrieval_chance_top1": 0.0102,
+  "brain_vec_norm_mean": 193.12,
+  "native_token_norm_mean": 157.78,
+  "l_mu_norm": 339.65,
+  "l_sd_mean": 3.6454
+}
